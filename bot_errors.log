@@ -1,0 +1,1749 @@
+2026-04-19 01:15:41,406 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 01:15:46,527 ERROR asyncio Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x10e5697f0>
+2026-04-19 01:15:46,527 ERROR asyncio Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10e3bbc50>, 415438.671539372)])']
+connector: <aiohttp.connector.TCPConnector object at 0x10e569400>
+2026-04-19 01:20:19,317 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 01:20:21,633 INFO aiogram.dispatcher Start polling
+2026-04-19 01:20:22,247 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 01:20:25,482 INFO aiogram.event Update id=815033136 is handled. Duration 2158 ms by bot id=8597770782
+2026-04-19 01:20:41,128 INFO aiogram.event Update id=815033137 is handled. Duration 686 ms by bot id=8597770782
+2026-04-19 01:20:46,556 INFO aiogram.event Update id=815033138 is handled. Duration 1390 ms by bot id=8597770782
+2026-04-19 01:20:51,157 INFO aiogram.event Update id=815033139 is handled. Duration 1323 ms by bot id=8597770782
+2026-04-19 01:20:54,617 INFO aiogram.event Update id=815033140 is handled. Duration 1299 ms by bot id=8597770782
+2026-04-19 01:21:12,642 INFO aiogram.event Update id=815033141 is handled. Duration 1281 ms by bot id=8597770782
+2026-04-19 01:21:15,433 INFO aiogram.event Update id=815033142 is handled. Duration 1333 ms by bot id=8597770782
+2026-04-19 01:21:19,860 INFO aiogram.event Update id=815033143 is handled. Duration 657 ms by bot id=8597770782
+2026-04-19 01:21:23,723 INFO aiogram.event Update id=815033144 is handled. Duration 1395 ms by bot id=8597770782
+2026-04-19 01:21:37,883 INFO aiogram.event Update id=815033145 is handled. Duration 1243 ms by bot id=8597770782
+2026-04-19 01:21:41,748 INFO aiogram.event Update id=815033146 is handled. Duration 1430 ms by bot id=8597770782
+2026-04-19 01:21:47,200 INFO aiogram.event Update id=815033147 is handled. Duration 1273 ms by bot id=8597770782
+2026-04-19 01:21:51,169 INFO aiogram.event Update id=815033148 is handled. Duration 1328 ms by bot id=8597770782
+2026-04-19 01:21:53,832 INFO aiogram.event Update id=815033149 is handled. Duration 1330 ms by bot id=8597770782
+2026-04-19 01:22:01,819 INFO aiogram.event Update id=815033150 is handled. Duration 1329 ms by bot id=8597770782
+2026-04-19 01:22:04,069 INFO aiogram.event Update id=815033151 is handled. Duration 1305 ms by bot id=8597770782
+2026-04-19 01:22:08,272 INFO aiogram.event Update id=815033152 is handled. Duration 1346 ms by bot id=8597770782
+2026-04-19 01:22:16,767 INFO aiogram.event Update id=815033153 is handled. Duration 3626 ms by bot id=8597770782
+2026-04-19 01:23:13,433 INFO aiogram.event Update id=815033154 is handled. Duration 54574 ms by bot id=8597770782
+2026-04-19 01:24:13,947 INFO aiogram.event Update id=815033155 is handled. Duration 3396 ms by bot id=8597770782
+2026-04-19 01:24:20,278 INFO aiogram.event Update id=815033156 is handled. Duration 681 ms by bot id=8597770782
+2026-04-19 01:24:24,377 INFO aiogram.event Update id=815033157 is handled. Duration 1329 ms by bot id=8597770782
+2026-04-19 01:24:28,899 INFO aiogram.event Update id=815033158 is handled. Duration 1245 ms by bot id=8597770782
+2026-04-19 01:24:30,825 INFO aiogram.event Update id=815033159 is handled. Duration 1430 ms by bot id=8597770782
+2026-04-19 01:24:33,237 INFO aiogram.event Update id=815033160 is handled. Duration 1245 ms by bot id=8597770782
+2026-04-19 01:24:35,057 INFO aiogram.event Update id=815033161 is handled. Duration 1268 ms by bot id=8597770782
+2026-04-19 01:24:37,193 INFO aiogram.event Update id=815033162 is handled. Duration 636 ms by bot id=8597770782
+2026-04-19 01:24:49,047 INFO aiogram.event Update id=815033163 is handled. Duration 1271 ms by bot id=8597770782
+2026-04-19 01:24:53,359 INFO aiogram.event Update id=815033164 is handled. Duration 1346 ms by bot id=8597770782
+2026-04-19 01:24:56,120 INFO aiogram.event Update id=815033165 is handled. Duration 1329 ms by bot id=8597770782
+2026-04-19 01:25:06,572 INFO aiogram.event Update id=815033166 is handled. Duration 1331 ms by bot id=8597770782
+2026-04-19 01:36:36,675 INFO aiogram.event Update id=815033167 is handled. Duration 765 ms by bot id=8597770782
+2026-04-19 01:36:41,421 INFO aiogram.event Update id=815033168 is handled. Duration 1468 ms by bot id=8597770782
+2026-04-19 01:36:48,664 INFO aiogram.event Update id=815033169 is handled. Duration 3129 ms by bot id=8597770782
+2026-04-19 01:36:52,524 INFO aiogram.event Update id=815033170 is handled. Duration 1357 ms by bot id=8597770782
+2026-04-19 01:36:55,407 INFO aiogram.event Update id=815033171 is handled. Duration 1365 ms by bot id=8597770782
+2026-04-19 01:36:57,028 INFO aiogram.event Update id=815033172 is handled. Duration 1357 ms by bot id=8597770782
+2026-04-19 01:37:03,047 INFO aiogram.event Update id=815033173 is handled. Duration 1437 ms by bot id=8597770782
+2026-04-19 01:37:08,368 INFO aiogram.event Update id=815033174 is handled. Duration 1501 ms by bot id=8597770782
+2026-04-19 02:08:01,823 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 02:08:01,824 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 02:08:14,897 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 03:31:07,996 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 03:31:07,996 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 03:32:09,342 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:32:09,342 WARNING aiogram.dispatcher Sleep for 1.363421 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-19 03:33:10,709 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:33:10,710 WARNING aiogram.dispatcher Sleep for 1.754894 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-19 03:34:12,469 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:34:12,471 WARNING aiogram.dispatcher Sleep for 2.296022 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-19 03:35:14,769 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:35:14,770 WARNING aiogram.dispatcher Sleep for 3.077819 seconds and try again... (tryings = 4, bot id = 8597770782)
+2026-04-19 03:36:17,851 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:36:17,852 WARNING aiogram.dispatcher Sleep for 3.891428 seconds and try again... (tryings = 5, bot id = 8597770782)
+2026-04-19 03:37:21,748 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:37:21,748 WARNING aiogram.dispatcher Sleep for 4.989116 seconds and try again... (tryings = 6, bot id = 8597770782)
+2026-04-19 03:38:26,739 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:38:26,739 WARNING aiogram.dispatcher Sleep for 4.965591 seconds and try again... (tryings = 7, bot id = 8597770782)
+2026-04-19 03:39:31,710 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:39:31,710 WARNING aiogram.dispatcher Sleep for 4.869855 seconds and try again... (tryings = 8, bot id = 8597770782)
+2026-04-19 03:40:36,584 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:40:36,586 WARNING aiogram.dispatcher Sleep for 5.020635 seconds and try again... (tryings = 9, bot id = 8597770782)
+2026-04-19 03:41:41,610 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:41:41,611 WARNING aiogram.dispatcher Sleep for 4.868625 seconds and try again... (tryings = 10, bot id = 8597770782)
+2026-04-19 03:42:46,482 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:42:46,483 WARNING aiogram.dispatcher Sleep for 5.016982 seconds and try again... (tryings = 11, bot id = 8597770782)
+2026-04-19 03:43:51,503 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:43:51,503 WARNING aiogram.dispatcher Sleep for 4.883455 seconds and try again... (tryings = 12, bot id = 8597770782)
+2026-04-19 03:44:56,389 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:44:56,389 WARNING aiogram.dispatcher Sleep for 4.998386 seconds and try again... (tryings = 13, bot id = 8597770782)
+2026-04-19 03:46:01,392 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:46:01,393 WARNING aiogram.dispatcher Sleep for 4.979809 seconds and try again... (tryings = 14, bot id = 8597770782)
+2026-04-19 03:47:06,377 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:47:06,377 WARNING aiogram.dispatcher Sleep for 4.976279 seconds and try again... (tryings = 15, bot id = 8597770782)
+2026-04-19 03:48:11,361 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:48:11,361 WARNING aiogram.dispatcher Sleep for 4.936306 seconds and try again... (tryings = 16, bot id = 8597770782)
+2026-04-19 03:49:16,304 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:49:16,304 WARNING aiogram.dispatcher Sleep for 5.048780 seconds and try again... (tryings = 17, bot id = 8597770782)
+2026-04-19 03:50:21,358 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:50:21,358 WARNING aiogram.dispatcher Sleep for 5.137797 seconds and try again... (tryings = 18, bot id = 8597770782)
+2026-04-19 03:51:26,500 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 03:51:26,500 WARNING aiogram.dispatcher Sleep for 5.180969 seconds and try again... (tryings = 19, bot id = 8597770782)
+2026-04-19 04:22:15,099 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:22:15,100 WARNING aiogram.dispatcher Sleep for 5.079290 seconds and try again... (tryings = 20, bot id = 8597770782)
+2026-04-19 04:23:19,841 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:23:19,842 WARNING aiogram.dispatcher Sleep for 4.853568 seconds and try again... (tryings = 21, bot id = 8597770782)
+2026-04-19 04:24:24,699 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:24:24,700 WARNING aiogram.dispatcher Sleep for 5.035138 seconds and try again... (tryings = 22, bot id = 8597770782)
+2026-04-19 04:25:29,740 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:25:29,740 WARNING aiogram.dispatcher Sleep for 5.102313 seconds and try again... (tryings = 23, bot id = 8597770782)
+2026-04-19 04:26:34,845 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:26:34,846 WARNING aiogram.dispatcher Sleep for 5.136729 seconds and try again... (tryings = 24, bot id = 8597770782)
+2026-04-19 04:27:39,986 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:27:39,986 WARNING aiogram.dispatcher Sleep for 4.929150 seconds and try again... (tryings = 25, bot id = 8597770782)
+2026-04-19 04:28:44,920 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:28:44,920 WARNING aiogram.dispatcher Sleep for 5.074138 seconds and try again... (tryings = 26, bot id = 8597770782)
+2026-04-19 04:29:49,998 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:29:49,999 WARNING aiogram.dispatcher Sleep for 5.150904 seconds and try again... (tryings = 27, bot id = 8597770782)
+2026-04-19 04:30:55,152 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:30:55,152 WARNING aiogram.dispatcher Sleep for 4.928274 seconds and try again... (tryings = 28, bot id = 8597770782)
+2026-04-19 04:32:00,085 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:32:00,086 WARNING aiogram.dispatcher Sleep for 4.920179 seconds and try again... (tryings = 29, bot id = 8597770782)
+2026-04-19 04:33:05,010 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:33:05,011 WARNING aiogram.dispatcher Sleep for 5.003178 seconds and try again... (tryings = 30, bot id = 8597770782)
+2026-04-19 04:34:10,018 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:34:10,019 WARNING aiogram.dispatcher Sleep for 5.071287 seconds and try again... (tryings = 31, bot id = 8597770782)
+2026-04-19 04:35:15,092 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:35:15,093 WARNING aiogram.dispatcher Sleep for 4.968893 seconds and try again... (tryings = 32, bot id = 8597770782)
+2026-04-19 04:36:20,067 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:36:20,068 WARNING aiogram.dispatcher Sleep for 4.861085 seconds and try again... (tryings = 33, bot id = 8597770782)
+2026-04-19 04:37:24,932 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:37:24,933 WARNING aiogram.dispatcher Sleep for 5.150545 seconds and try again... (tryings = 34, bot id = 8597770782)
+2026-04-19 04:38:30,088 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:38:30,089 WARNING aiogram.dispatcher Sleep for 4.985020 seconds and try again... (tryings = 35, bot id = 8597770782)
+2026-04-19 04:39:35,076 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:39:35,077 WARNING aiogram.dispatcher Sleep for 5.054023 seconds and try again... (tryings = 36, bot id = 8597770782)
+2026-04-19 04:40:40,133 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:40:40,134 WARNING aiogram.dispatcher Sleep for 4.985913 seconds and try again... (tryings = 37, bot id = 8597770782)
+2026-04-19 04:41:45,123 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:41:45,123 WARNING aiogram.dispatcher Sleep for 4.993030 seconds and try again... (tryings = 38, bot id = 8597770782)
+2026-04-19 04:42:50,120 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 04:42:50,121 WARNING aiogram.dispatcher Sleep for 4.945244 seconds and try again... (tryings = 39, bot id = 8597770782)
+2026-04-19 05:00:02,779 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:00:02,780 WARNING aiogram.dispatcher Sleep for 4.954919 seconds and try again... (tryings = 40, bot id = 8597770782)
+2026-04-19 05:17:35,936 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:17:35,937 WARNING aiogram.dispatcher Sleep for 5.143677 seconds and try again... (tryings = 41, bot id = 8597770782)
+2026-04-19 05:18:41,229 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:18:41,229 WARNING aiogram.dispatcher Sleep for 5.047668 seconds and try again... (tryings = 42, bot id = 8597770782)
+2026-04-19 05:19:46,282 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:19:46,283 WARNING aiogram.dispatcher Sleep for 5.102833 seconds and try again... (tryings = 43, bot id = 8597770782)
+2026-04-19 05:20:51,393 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:20:51,393 WARNING aiogram.dispatcher Sleep for 5.055863 seconds and try again... (tryings = 44, bot id = 8597770782)
+2026-04-19 05:21:56,455 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:21:56,455 WARNING aiogram.dispatcher Sleep for 4.984968 seconds and try again... (tryings = 45, bot id = 8597770782)
+2026-04-19 05:23:01,445 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:23:01,446 WARNING aiogram.dispatcher Sleep for 5.080711 seconds and try again... (tryings = 46, bot id = 8597770782)
+2026-04-19 05:24:06,531 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:24:06,532 WARNING aiogram.dispatcher Sleep for 4.882363 seconds and try again... (tryings = 47, bot id = 8597770782)
+2026-04-19 05:25:11,419 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:25:11,420 WARNING aiogram.dispatcher Sleep for 5.166730 seconds and try again... (tryings = 48, bot id = 8597770782)
+2026-04-19 05:26:16,591 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:26:16,592 WARNING aiogram.dispatcher Sleep for 4.880244 seconds and try again... (tryings = 49, bot id = 8597770782)
+2026-04-19 05:27:21,480 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:27:21,480 WARNING aiogram.dispatcher Sleep for 4.934408 seconds and try again... (tryings = 50, bot id = 8597770782)
+2026-04-19 05:28:26,419 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:28:26,419 WARNING aiogram.dispatcher Sleep for 4.896802 seconds and try again... (tryings = 51, bot id = 8597770782)
+2026-04-19 05:29:31,322 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:29:31,323 WARNING aiogram.dispatcher Sleep for 5.002543 seconds and try again... (tryings = 52, bot id = 8597770782)
+2026-04-19 05:30:36,328 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:30:36,329 WARNING aiogram.dispatcher Sleep for 5.154561 seconds and try again... (tryings = 53, bot id = 8597770782)
+2026-04-19 05:31:41,490 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:31:41,490 WARNING aiogram.dispatcher Sleep for 4.919243 seconds and try again... (tryings = 54, bot id = 8597770782)
+2026-04-19 05:32:46,415 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:32:46,416 WARNING aiogram.dispatcher Sleep for 4.959339 seconds and try again... (tryings = 55, bot id = 8597770782)
+2026-04-19 05:33:51,382 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:33:51,382 WARNING aiogram.dispatcher Sleep for 4.901141 seconds and try again... (tryings = 56, bot id = 8597770782)
+2026-04-19 05:34:56,290 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:34:56,290 WARNING aiogram.dispatcher Sleep for 5.077317 seconds and try again... (tryings = 57, bot id = 8597770782)
+2026-04-19 05:36:01,704 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:36:01,704 WARNING aiogram.dispatcher Sleep for 5.021676 seconds and try again... (tryings = 58, bot id = 8597770782)
+2026-04-19 05:37:06,732 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:37:06,732 WARNING aiogram.dispatcher Sleep for 4.961371 seconds and try again... (tryings = 59, bot id = 8597770782)
+2026-04-19 05:38:11,701 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:38:11,701 WARNING aiogram.dispatcher Sleep for 4.854957 seconds and try again... (tryings = 60, bot id = 8597770782)
+2026-04-19 05:39:16,561 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:39:16,562 WARNING aiogram.dispatcher Sleep for 4.992174 seconds and try again... (tryings = 61, bot id = 8597770782)
+2026-04-19 05:40:21,561 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:40:21,562 WARNING aiogram.dispatcher Sleep for 4.873478 seconds and try again... (tryings = 62, bot id = 8597770782)
+2026-04-19 05:41:26,441 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:41:26,441 WARNING aiogram.dispatcher Sleep for 4.888724 seconds and try again... (tryings = 63, bot id = 8597770782)
+2026-04-19 05:42:31,335 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:42:31,336 WARNING aiogram.dispatcher Sleep for 5.027911 seconds and try again... (tryings = 64, bot id = 8597770782)
+2026-04-19 05:43:36,368 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 05:43:36,369 WARNING aiogram.dispatcher Sleep for 5.092332 seconds and try again... (tryings = 65, bot id = 8597770782)
+2026-04-19 06:01:08,264 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:01:08,264 WARNING aiogram.dispatcher Sleep for 5.049930 seconds and try again... (tryings = 66, bot id = 8597770782)
+2026-04-19 06:18:05,966 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:18:05,967 WARNING aiogram.dispatcher Sleep for 5.234145 seconds and try again... (tryings = 67, bot id = 8597770782)
+2026-04-19 06:19:11,210 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:19:11,212 WARNING aiogram.dispatcher Sleep for 4.873929 seconds and try again... (tryings = 68, bot id = 8597770782)
+2026-04-19 06:20:16,091 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:20:16,093 WARNING aiogram.dispatcher Sleep for 4.994954 seconds and try again... (tryings = 69, bot id = 8597770782)
+2026-04-19 06:21:21,094 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:21:21,095 WARNING aiogram.dispatcher Sleep for 5.108833 seconds and try again... (tryings = 70, bot id = 8597770782)
+2026-04-19 06:40:03,018 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:40:03,020 WARNING aiogram.dispatcher Sleep for 5.120658 seconds and try again... (tryings = 71, bot id = 8597770782)
+2026-04-19 06:41:08,137 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:41:08,138 WARNING aiogram.dispatcher Sleep for 5.106991 seconds and try again... (tryings = 72, bot id = 8597770782)
+2026-04-19 06:42:13,249 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:42:13,249 WARNING aiogram.dispatcher Sleep for 4.951580 seconds and try again... (tryings = 73, bot id = 8597770782)
+2026-04-19 06:43:18,205 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:43:18,205 WARNING aiogram.dispatcher Sleep for 5.027162 seconds and try again... (tryings = 74, bot id = 8597770782)
+2026-04-19 06:44:23,236 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:44:23,237 WARNING aiogram.dispatcher Sleep for 5.052865 seconds and try again... (tryings = 75, bot id = 8597770782)
+2026-04-19 06:45:28,292 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:45:28,293 WARNING aiogram.dispatcher Sleep for 4.856882 seconds and try again... (tryings = 76, bot id = 8597770782)
+2026-04-19 06:46:33,154 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:46:33,155 WARNING aiogram.dispatcher Sleep for 4.962377 seconds and try again... (tryings = 77, bot id = 8597770782)
+2026-04-19 06:47:38,121 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:47:38,121 WARNING aiogram.dispatcher Sleep for 4.814041 seconds and try again... (tryings = 78, bot id = 8597770782)
+2026-04-19 06:48:42,944 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:48:42,944 WARNING aiogram.dispatcher Sleep for 4.838177 seconds and try again... (tryings = 79, bot id = 8597770782)
+2026-04-19 06:49:47,787 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:49:47,787 WARNING aiogram.dispatcher Sleep for 4.851319 seconds and try again... (tryings = 80, bot id = 8597770782)
+2026-04-19 06:50:52,645 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:50:52,645 WARNING aiogram.dispatcher Sleep for 5.037137 seconds and try again... (tryings = 81, bot id = 8597770782)
+2026-04-19 06:51:57,688 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:51:57,689 WARNING aiogram.dispatcher Sleep for 5.013810 seconds and try again... (tryings = 82, bot id = 8597770782)
+2026-04-19 06:53:02,706 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:53:02,707 WARNING aiogram.dispatcher Sleep for 5.046641 seconds and try again... (tryings = 83, bot id = 8597770782)
+2026-04-19 06:54:07,759 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:54:07,759 WARNING aiogram.dispatcher Sleep for 4.957182 seconds and try again... (tryings = 84, bot id = 8597770782)
+2026-04-19 06:55:12,721 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:55:12,721 WARNING aiogram.dispatcher Sleep for 4.936411 seconds and try again... (tryings = 85, bot id = 8597770782)
+2026-04-19 06:56:17,665 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:56:17,665 WARNING aiogram.dispatcher Sleep for 4.930597 seconds and try again... (tryings = 86, bot id = 8597770782)
+2026-04-19 06:57:22,603 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:57:22,603 WARNING aiogram.dispatcher Sleep for 5.074441 seconds and try again... (tryings = 87, bot id = 8597770782)
+2026-04-19 06:58:27,682 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:58:27,683 WARNING aiogram.dispatcher Sleep for 4.874832 seconds and try again... (tryings = 88, bot id = 8597770782)
+2026-04-19 06:59:32,565 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 06:59:32,566 WARNING aiogram.dispatcher Sleep for 5.085295 seconds and try again... (tryings = 89, bot id = 8597770782)
+2026-04-19 07:00:37,658 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:00:37,658 WARNING aiogram.dispatcher Sleep for 5.075323 seconds and try again... (tryings = 90, bot id = 8597770782)
+2026-04-19 07:01:42,738 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:01:42,739 WARNING aiogram.dispatcher Sleep for 4.876807 seconds and try again... (tryings = 91, bot id = 8597770782)
+2026-04-19 07:02:47,623 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:02:47,623 WARNING aiogram.dispatcher Sleep for 5.035537 seconds and try again... (tryings = 92, bot id = 8597770782)
+2026-04-19 07:03:52,665 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:03:52,665 WARNING aiogram.dispatcher Sleep for 4.916164 seconds and try again... (tryings = 93, bot id = 8597770782)
+2026-04-19 07:04:57,587 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:04:57,588 WARNING aiogram.dispatcher Sleep for 4.969388 seconds and try again... (tryings = 94, bot id = 8597770782)
+2026-04-19 07:06:02,564 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:06:02,565 WARNING aiogram.dispatcher Sleep for 4.823526 seconds and try again... (tryings = 95, bot id = 8597770782)
+2026-04-19 07:07:07,394 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:07:07,395 WARNING aiogram.dispatcher Sleep for 5.010149 seconds and try again... (tryings = 96, bot id = 8597770782)
+2026-04-19 07:38:00,974 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:38:00,974 WARNING aiogram.dispatcher Sleep for 5.049753 seconds and try again... (tryings = 97, bot id = 8597770782)
+2026-04-19 07:39:06,162 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:39:06,163 WARNING aiogram.dispatcher Sleep for 5.062676 seconds and try again... (tryings = 98, bot id = 8597770782)
+2026-04-19 07:40:11,232 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:40:11,232 WARNING aiogram.dispatcher Sleep for 5.185575 seconds and try again... (tryings = 99, bot id = 8597770782)
+2026-04-19 07:41:16,425 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:41:16,425 WARNING aiogram.dispatcher Sleep for 4.964526 seconds and try again... (tryings = 100, bot id = 8597770782)
+2026-04-19 07:42:21,396 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:42:21,396 WARNING aiogram.dispatcher Sleep for 5.121433 seconds and try again... (tryings = 101, bot id = 8597770782)
+2026-04-19 07:58:41,764 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:58:41,764 WARNING aiogram.dispatcher Sleep for 4.930044 seconds and try again... (tryings = 102, bot id = 8597770782)
+2026-04-19 07:59:46,774 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 07:59:46,774 WARNING aiogram.dispatcher Sleep for 4.813890 seconds and try again... (tryings = 103, bot id = 8597770782)
+2026-04-19 08:00:51,597 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:00:51,597 WARNING aiogram.dispatcher Sleep for 5.055449 seconds and try again... (tryings = 104, bot id = 8597770782)
+2026-04-19 08:01:56,661 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:01:56,662 WARNING aiogram.dispatcher Sleep for 4.790165 seconds and try again... (tryings = 105, bot id = 8597770782)
+2026-04-19 08:03:01,457 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:03:01,458 WARNING aiogram.dispatcher Sleep for 5.046923 seconds and try again... (tryings = 106, bot id = 8597770782)
+2026-04-19 08:04:06,511 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:04:06,511 WARNING aiogram.dispatcher Sleep for 5.155722 seconds and try again... (tryings = 107, bot id = 8597770782)
+2026-04-19 08:05:11,675 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:05:11,676 WARNING aiogram.dispatcher Sleep for 5.106154 seconds and try again... (tryings = 108, bot id = 8597770782)
+2026-04-19 08:06:16,788 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:06:16,789 WARNING aiogram.dispatcher Sleep for 4.978417 seconds and try again... (tryings = 109, bot id = 8597770782)
+2026-04-19 08:07:21,774 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:07:21,774 WARNING aiogram.dispatcher Sleep for 5.047580 seconds and try again... (tryings = 110, bot id = 8597770782)
+2026-04-19 08:08:26,829 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:08:26,830 WARNING aiogram.dispatcher Sleep for 4.958210 seconds and try again... (tryings = 111, bot id = 8597770782)
+2026-04-19 08:09:31,794 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:09:31,795 WARNING aiogram.dispatcher Sleep for 5.031230 seconds and try again... (tryings = 112, bot id = 8597770782)
+2026-04-19 08:10:36,834 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:10:36,835 WARNING aiogram.dispatcher Sleep for 4.928016 seconds and try again... (tryings = 113, bot id = 8597770782)
+2026-04-19 08:11:41,771 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:11:41,771 WARNING aiogram.dispatcher Sleep for 5.046679 seconds and try again... (tryings = 114, bot id = 8597770782)
+2026-04-19 08:12:47,156 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:12:47,156 WARNING aiogram.dispatcher Sleep for 5.030965 seconds and try again... (tryings = 115, bot id = 8597770782)
+2026-04-19 08:13:52,194 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:13:52,195 WARNING aiogram.dispatcher Sleep for 4.870981 seconds and try again... (tryings = 116, bot id = 8597770782)
+2026-04-19 08:14:57,075 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:14:57,075 WARNING aiogram.dispatcher Sleep for 4.930063 seconds and try again... (tryings = 117, bot id = 8597770782)
+2026-04-19 08:16:02,010 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:16:02,011 WARNING aiogram.dispatcher Sleep for 5.189791 seconds and try again... (tryings = 118, bot id = 8597770782)
+2026-04-19 08:17:07,205 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:17:07,205 WARNING aiogram.dispatcher Sleep for 5.145589 seconds and try again... (tryings = 119, bot id = 8597770782)
+2026-04-19 08:18:12,356 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:18:12,357 WARNING aiogram.dispatcher Sleep for 5.011125 seconds and try again... (tryings = 120, bot id = 8597770782)
+2026-04-19 08:19:17,375 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:19:17,376 WARNING aiogram.dispatcher Sleep for 4.925924 seconds and try again... (tryings = 121, bot id = 8597770782)
+2026-04-19 08:20:22,307 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:20:22,308 WARNING aiogram.dispatcher Sleep for 5.014061 seconds and try again... (tryings = 122, bot id = 8597770782)
+2026-04-19 08:21:27,330 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:21:27,330 WARNING aiogram.dispatcher Sleep for 5.070570 seconds and try again... (tryings = 123, bot id = 8597770782)
+2026-04-19 08:22:32,546 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 08:22:32,547 WARNING aiogram.dispatcher Sleep for 4.941412 seconds and try again... (tryings = 124, bot id = 8597770782)
+2026-04-19 08:22:49,397 INFO aiogram.dispatcher Connection established (tryings = 125, bot id = 8597770782)
+2026-04-19 09:02:09,465 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 09:02:09,466 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 09:02:22,359 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 09:20:17,921 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 09:20:17,921 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 09:20:30,843 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 10:30:12,309 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 10:30:12,310 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 10:30:25,286 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 11:30:32,364 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 11:30:32,365 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 11:30:45,568 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 12:27:40,329 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 12:27:40,330 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 12:27:53,580 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 13:06:14,228 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 13:06:14,229 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 13:06:27,139 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 13:26:34,852 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 13:26:34,852 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 13:26:47,722 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 14:07:18,521 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 14:07:18,522 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 14:25:28,915 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:25:28,915 WARNING aiogram.dispatcher Sleep for 1.439520 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-19 14:26:30,167 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:26:30,167 WARNING aiogram.dispatcher Sleep for 1.954812 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-19 14:27:32,128 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:27:32,129 WARNING aiogram.dispatcher Sleep for 2.416372 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-19 14:28:34,550 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:28:34,550 WARNING aiogram.dispatcher Sleep for 2.941164 seconds and try again... (tryings = 4, bot id = 8597770782)
+2026-04-19 14:29:37,498 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:29:37,498 WARNING aiogram.dispatcher Sleep for 3.826234 seconds and try again... (tryings = 5, bot id = 8597770782)
+2026-04-19 14:30:41,331 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:30:41,333 WARNING aiogram.dispatcher Sleep for 5.028089 seconds and try again... (tryings = 6, bot id = 8597770782)
+2026-04-19 14:31:46,367 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:31:46,367 WARNING aiogram.dispatcher Sleep for 4.856951 seconds and try again... (tryings = 7, bot id = 8597770782)
+2026-04-19 14:32:51,232 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:32:51,233 WARNING aiogram.dispatcher Sleep for 5.068189 seconds and try again... (tryings = 8, bot id = 8597770782)
+2026-04-19 14:33:56,308 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:33:56,308 WARNING aiogram.dispatcher Sleep for 4.926643 seconds and try again... (tryings = 9, bot id = 8597770782)
+2026-04-19 14:35:01,241 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:35:01,241 WARNING aiogram.dispatcher Sleep for 4.957659 seconds and try again... (tryings = 10, bot id = 8597770782)
+2026-04-19 14:36:06,204 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:36:06,205 WARNING aiogram.dispatcher Sleep for 5.198926 seconds and try again... (tryings = 11, bot id = 8597770782)
+2026-04-19 14:37:11,409 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:37:11,410 WARNING aiogram.dispatcher Sleep for 4.887448 seconds and try again... (tryings = 12, bot id = 8597770782)
+2026-04-19 14:38:16,303 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:38:16,304 WARNING aiogram.dispatcher Sleep for 4.919777 seconds and try again... (tryings = 13, bot id = 8597770782)
+2026-04-19 14:39:21,232 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:39:21,232 WARNING aiogram.dispatcher Sleep for 5.224889 seconds and try again... (tryings = 14, bot id = 8597770782)
+2026-04-19 14:40:26,801 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:40:26,801 WARNING aiogram.dispatcher Sleep for 5.034713 seconds and try again... (tryings = 15, bot id = 8597770782)
+2026-04-19 14:41:31,840 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:41:31,841 WARNING aiogram.dispatcher Sleep for 5.124604 seconds and try again... (tryings = 16, bot id = 8597770782)
+2026-04-19 14:42:36,974 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:42:36,974 WARNING aiogram.dispatcher Sleep for 4.977845 seconds and try again... (tryings = 17, bot id = 8597770782)
+2026-04-19 14:43:41,959 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:43:41,959 WARNING aiogram.dispatcher Sleep for 4.945658 seconds and try again... (tryings = 18, bot id = 8597770782)
+2026-04-19 14:44:46,911 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:44:46,911 WARNING aiogram.dispatcher Sleep for 5.059332 seconds and try again... (tryings = 19, bot id = 8597770782)
+2026-04-19 14:45:51,977 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:45:51,977 WARNING aiogram.dispatcher Sleep for 5.047725 seconds and try again... (tryings = 20, bot id = 8597770782)
+2026-04-19 14:46:57,031 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 14:46:57,032 WARNING aiogram.dispatcher Sleep for 4.935595 seconds and try again... (tryings = 21, bot id = 8597770782)
+2026-04-19 15:08:14,960 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-19 15:08:14,961 WARNING aiogram.dispatcher Sleep for 4.851176 seconds and try again... (tryings = 22, bot id = 8597770782)
+2026-04-19 15:08:31,660 INFO aiogram.dispatcher Connection established (tryings = 23, bot id = 8597770782)
+2026-04-19 15:23:31,740 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 15:23:31,742 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 15:23:44,627 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 15:43:16,922 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 15:43:19,226 INFO aiogram.dispatcher Start polling
+2026-04-19 15:43:19,933 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 15:43:36,726 INFO aiogram.event Update id=815033176 is handled. Duration 2278 ms by bot id=8597770782
+2026-04-19 15:43:46,734 INFO aiogram.event Update id=815033177 is handled. Duration 645 ms by bot id=8597770782
+2026-04-19 15:44:03,838 INFO aiogram.event Update id=815033178 is handled. Duration 8275 ms by bot id=8597770782
+2026-04-19 15:44:39,511 INFO aiogram.event Update id=815033179 is handled. Duration 32581 ms by bot id=8597770782
+2026-04-19 16:04:46,898 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 16:04:49,274 INFO aiogram.dispatcher Start polling
+2026-04-19 16:04:49,953 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 16:04:58,426 INFO aiogram.event Update id=815033180 is handled. Duration 2328 ms by bot id=8597770782
+2026-04-19 16:05:25,441 INFO aiogram.event Update id=815033181 is handled. Duration 3748 ms by bot id=8597770782
+2026-04-19 16:05:34,666 INFO aiogram.event Update id=815033182 is handled. Duration 6930 ms by bot id=8597770782
+2026-04-19 16:05:43,749 INFO aiogram.event Update id=815033183 is handled. Duration 1987 ms by bot id=8597770782
+2026-04-19 16:34:04,230 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 16:34:06,566 INFO aiogram.dispatcher Start polling
+2026-04-19 16:34:07,221 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 16:34:15,916 INFO aiogram.event Update id=815033184 is handled. Duration 2286 ms by bot id=8597770782
+2026-04-19 16:34:24,665 INFO aiogram.event Update id=815033185 is handled. Duration 3775 ms by bot id=8597770782
+2026-04-19 16:34:45,466 INFO aiogram.event Update id=815033186 is handled. Duration 4097 ms by bot id=8597770782
+2026-04-19 16:35:45,858 INFO aiogram.event Update id=815033187 is handled. Duration 50320 ms by bot id=8597770782
+2026-04-19 16:46:16,215 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 16:46:18,747 INFO aiogram.dispatcher Start polling
+2026-04-19 16:46:19,336 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 16:46:45,437 INFO aiogram.event Update id=815033188 is handled. Duration 2253 ms by bot id=8597770782
+2026-04-19 16:46:56,395 INFO aiogram.event Update id=815033189 is handled. Duration 3761 ms by bot id=8597770782
+2026-04-19 16:47:46,559 INFO aiogram.event Update id=815033190 is handled. Duration 47240 ms by bot id=8597770782
+2026-04-19 16:48:20,248 INFO aiogram.event Update id=815033191 is handled. Duration 4189 ms by bot id=8597770782
+2026-04-19 16:48:42,722 INFO aiogram.event Update id=815033192 is handled. Duration 18665 ms by bot id=8597770782
+2026-04-19 16:49:03,322 INFO aiogram.event Update id=815033193 is handled. Duration 4414 ms by bot id=8597770782
+2026-04-19 16:50:03,993 INFO aiogram.event Update id=815033194 is handled. Duration 44771 ms by bot id=8597770782
+2026-04-19 16:54:11,809 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 16:54:14,152 INFO aiogram.dispatcher Start polling
+2026-04-19 16:54:14,766 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 16:54:40,891 INFO aiogram.event Update id=815033195 is handled. Duration 2248 ms by bot id=8597770782
+2026-04-19 16:54:49,376 INFO aiogram.event Update id=815033196 is handled. Duration 4299 ms by bot id=8597770782
+2026-04-19 16:56:07,403 INFO aiogram.event Update id=815033197 is handled. Duration 70456 ms by bot id=8597770782
+2026-04-19 16:56:47,029 INFO aiogram.event Update id=815033198 is handled. Duration 4193 ms by bot id=8597770782
+2026-04-19 17:02:22,306 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 17:02:24,748 INFO aiogram.dispatcher Start polling
+2026-04-19 17:02:25,366 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 17:02:37,548 INFO aiogram.event Update id=815033199 is handled. Duration 2603 ms by bot id=8597770782
+2026-04-19 17:02:45,023 INFO aiogram.event Update id=815033200 is handled. Duration 4061 ms by bot id=8597770782
+2026-04-19 17:02:54,169 INFO aiogram.event Update id=815033201 is handled. Duration 7199 ms by bot id=8597770782
+2026-04-19 17:03:06,526 INFO aiogram.event Update id=815033202 is handled. Duration 3791 ms by bot id=8597770782
+2026-04-19 17:03:16,061 INFO aiogram.event Update id=815033203 is handled. Duration 5237 ms by bot id=8597770782
+2026-04-19 17:03:32,229 INFO aiogram.event Update id=815033204 is handled. Duration 4105 ms by bot id=8597770782
+2026-04-19 17:04:45,970 INFO aiogram.event Update id=815033205 is handled. Duration 70054 ms by bot id=8597770782
+2026-04-19 17:07:10,323 INFO aiogram.event Update id=815033206 is handled. Duration 14166 ms by bot id=8597770782
+2026-04-19 17:07:21,983 INFO aiogram.event Update id=815033207 is handled. Duration 615 ms by bot id=8597770782
+2026-04-19 17:08:34,618 INFO aiogram.event Update id=815033208 is handled. Duration 620 ms by bot id=8597770782
+2026-04-19 17:09:05,535 INFO aiogram.event Update id=815033209 is handled. Duration 4734 ms by bot id=8597770782
+2026-04-19 17:09:14,853 INFO aiogram.event Update id=815033210 is handled. Duration 4412 ms by bot id=8597770782
+2026-04-19 17:09:30,748 INFO aiogram.event Update id=815033211 is handled. Duration 646 ms by bot id=8597770782
+2026-04-19 17:09:35,849 INFO aiogram.event Update id=815033212 is handled. Duration 716 ms by bot id=8597770782
+2026-04-19 17:09:52,642 INFO aiogram.event Update id=815033213 is handled. Duration 13901 ms by bot id=8597770782
+2026-04-19 17:35:53,517 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 17:35:55,883 INFO aiogram.dispatcher Start polling
+2026-04-19 17:35:56,592 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 17:36:42,666 INFO aiogram.event Update id=815033214 is handled. Duration 10900 ms by bot id=8597770782
+2026-04-19 17:36:57,308 WARNING root Recognition: Неверный или отсутствующий токен AudD (проверьте AUDD_API_TOKEN).
+2026-04-19 17:36:57,929 INFO aiogram.event Update id=815033215 is handled. Duration 8190 ms by bot id=8597770782
+2026-04-19 17:37:54,038 INFO aiogram.event Update id=815033216 is handled. Duration 4387 ms by bot id=8597770782
+2026-04-19 17:38:42,042 INFO aiogram.event Update id=815033217 is handled. Duration 43908 ms by bot id=8597770782
+2026-04-19 17:38:48,106 INFO aiogram.event Update id=815033218 is handled. Duration 1961 ms by bot id=8597770782
+2026-04-19 17:39:08,483 INFO aiogram.event Update id=815033219 is handled. Duration 1291 ms by bot id=8597770782
+2026-04-19 17:39:28,451 INFO aiogram.event Update id=815033220 is handled. Duration 718 ms by bot id=8597770782
+2026-04-19 17:39:31,428 INFO aiogram.event Update id=815033221 is handled. Duration 1337 ms by bot id=8597770782
+2026-04-19 17:39:36,241 INFO aiogram.event Update id=815033222 is handled. Duration 1270 ms by bot id=8597770782
+2026-04-19 17:39:40,335 INFO aiogram.event Update id=815033223 is handled. Duration 1440 ms by bot id=8597770782
+2026-04-19 17:39:47,046 INFO aiogram.event Update id=815033224 is handled. Duration 626 ms by bot id=8597770782
+2026-04-19 17:39:51,666 INFO aiogram.event Update id=815033225 is handled. Duration 1301 ms by bot id=8597770782
+2026-04-19 17:39:56,816 INFO aiogram.event Update id=815033226 is handled. Duration 1342 ms by bot id=8597770782
+2026-04-19 17:40:35,552 WARNING root Recognition: Неверный или отсутствующий токен AudD (проверьте AUDD_API_TOKEN).
+2026-04-19 17:40:36,172 INFO aiogram.event Update id=815033227 is handled. Duration 7001 ms by bot id=8597770782
+2026-04-19 17:40:58,358 INFO aiogram.event Update id=815033228 is handled. Duration 6437 ms by bot id=8597770782
+2026-04-19 17:41:08,607 INFO aiogram.event Update id=815033229 is handled. Duration 5433 ms by bot id=8597770782
+2026-04-19 17:41:28,274 INFO aiogram.event Update id=815033230 is handled. Duration 3908 ms by bot id=8597770782
+2026-04-19 17:41:55,201 INFO aiogram.event Update id=815033231 is handled. Duration 20929 ms by bot id=8597770782
+2026-04-19 17:42:51,714 INFO aiogram.event Update id=815033232 is handled. Duration 2047 ms by bot id=8597770782
+2026-04-19 17:43:03,898 INFO aiogram.event Update id=815033233 is handled. Duration 683 ms by bot id=8597770782
+2026-04-19 17:43:11,371 INFO aiogram.event Update id=815033234 is handled. Duration 1428 ms by bot id=8597770782
+2026-04-19 17:43:20,705 INFO aiogram.event Update id=815033235 is handled. Duration 5595 ms by bot id=8597770782
+2026-04-19 17:43:35,714 INFO aiogram.event Update id=815033236 is handled. Duration 4291 ms by bot id=8597770782
+2026-04-19 17:43:43,584 INFO aiogram.event Update id=815033237 is handled. Duration 4535 ms by bot id=8597770782
+2026-04-19 17:44:03,413 INFO aiogram.event Update id=815033238 is handled. Duration 3707 ms by bot id=8597770782
+2026-04-19 17:44:15,683 INFO aiogram.event Update id=815033239 is handled. Duration 3893 ms by bot id=8597770782
+2026-04-19 17:44:27,472 INFO aiogram.event Update id=815033240 is handled. Duration 6733 ms by bot id=8597770782
+2026-04-19 17:44:34,480 INFO aiogram.event Update id=815033241 is handled. Duration 2005 ms by bot id=8597770782
+2026-04-19 17:44:51,398 INFO aiogram.event Update id=815033242 is handled. Duration 4178 ms by bot id=8597770782
+2026-04-19 17:45:41,556 INFO aiogram.event Update id=815033243 is handled. Duration 43995 ms by bot id=8597770782
+2026-04-19 17:46:06,216 INFO aiogram.event Update id=815033244 is handled. Duration 16911 ms by bot id=8597770782
+2026-04-19 17:46:12,415 INFO aiogram.event Update id=815033245 is handled. Duration 1288 ms by bot id=8597770782
+2026-04-19 17:46:28,187 INFO aiogram.event Update id=815033246 is handled. Duration 1969 ms by bot id=8597770782
+2026-04-19 17:46:30,135 INFO aiogram.event Update id=815033247 is handled. Duration 719 ms by bot id=8597770782
+2026-04-19 17:46:52,046 INFO aiogram.event Update id=815033248 is handled. Duration 732 ms by bot id=8597770782
+2026-04-19 17:47:05,032 INFO aiogram.event Update id=815033249 is handled. Duration 5745 ms by bot id=8597770782
+2026-04-19 17:49:16,649 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 17:49:19,035 INFO aiogram.dispatcher Start polling
+2026-04-19 17:49:19,750 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 17:49:28,060 INFO aiogram.event Update id=815033252 is handled. Duration 2266 ms by bot id=8597770782
+2026-04-19 17:49:34,696 INFO aiogram.event Update id=815033253 is handled. Duration 1326 ms by bot id=8597770782
+2026-04-19 17:49:38,073 INFO aiogram.event Update id=815033254 is handled. Duration 1264 ms by bot id=8597770782
+2026-04-19 17:49:43,225 INFO aiogram.event Update id=815033255 is handled. Duration 643 ms by bot id=8597770782
+2026-04-19 17:49:46,572 INFO aiogram.event Update id=815033256 is handled. Duration 1431 ms by bot id=8597770782
+2026-04-19 17:49:48,905 INFO aiogram.event Update id=815033257 is handled. Duration 1265 ms by bot id=8597770782
+2026-04-19 17:49:57,103 INFO aiogram.event Update id=815033258 is handled. Duration 1313 ms by bot id=8597770782
+2026-04-19 17:49:59,706 INFO aiogram.event Update id=815033259 is handled. Duration 1366 ms by bot id=8597770782
+2026-04-19 17:50:02,237 INFO aiogram.event Update id=815033260 is handled. Duration 1248 ms by bot id=8597770782
+2026-04-19 17:50:18,110 INFO aiogram.event Update id=815033261 is handled. Duration 1407 ms by bot id=8597770782
+2026-04-19 17:53:33,790 INFO aiogram.event Update id=815033262 is handled. Duration 648 ms by bot id=8597770782
+2026-04-19 17:53:37,467 INFO aiogram.event Update id=815033263 is handled. Duration 1315 ms by bot id=8597770782
+2026-04-19 17:53:45,170 INFO aiogram.event Update id=815033264 is handled. Duration 4088 ms by bot id=8597770782
+2026-04-19 17:54:18,767 INFO aiogram.event Update id=815033265 is handled. Duration 26332 ms by bot id=8597770782
+2026-04-19 18:50:05,925 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 18:50:05,926 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 18:50:12,961 INFO aiogram.event Update id=815033266 is not handled. Duration 32985 ms by bot id=8597770782
+2026-04-19 18:50:12,961 ERROR aiogram.event Cause exception while process update id=815033266 by bot id=8597770782
+TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 167, in make_request
+    async with session.post(
+               ~~~~~~~~~~~~^
+        url,
+        ^^^^
+        data=form,
+        ^^^^^^^^^^
+        timeout=self.timeout if timeout is None else timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiohttp/client.py", line 1521, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiohttp/client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiohttp/client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiohttp/streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2775, in pick_search_track
+    result = await send_track_audio(callback.message, callback.from_user.id, track, sponsor_url)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 1836, in send_track_audio
+    sent_msg = await message.answer_audio(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}") from e
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 18:50:19,070 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 19:33:46,696 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-19 19:33:46,697 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 19:33:59,607 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 19:40:12,039 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 19:40:14,503 INFO aiogram.dispatcher Start polling
+2026-04-19 19:40:15,156 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 19:40:47,912 WARNING root Recognition: Неверный или отсутствующий токен AudD (проверьте AUDD_API_TOKEN).
+2026-04-19 19:40:48,514 INFO aiogram.event Update id=815033271 is handled. Duration 10671 ms by bot id=8597770782
+2026-04-19 19:42:03,475 WARNING root Recognition: Неверный или отсутствующий токен AudD (проверьте AUDD_API_TOKEN).
+2026-04-19 19:42:04,136 INFO aiogram.event Update id=815033272 is handled. Duration 19211 ms by bot id=8597770782
+2026-04-19 19:43:21,586 INFO aiogram.event Update id=815033273 is handled. Duration 4134 ms by bot id=8597770782
+2026-04-19 19:43:34,468 INFO aiogram.event Update id=815033274 is handled. Duration 6785 ms by bot id=8597770782
+2026-04-19 19:44:36,752 INFO aiogram.event Update id=815033275 is handled. Duration 673 ms by bot id=8597770782
+2026-04-19 19:45:12,904 INFO aiogram.event Update id=815033276 is handled. Duration 33836 ms by bot id=8597770782
+2026-04-19 19:45:16,849 INFO aiogram.event Update id=815033277 is handled. Duration 676 ms by bot id=8597770782
+2026-04-19 19:45:29,287 INFO aiogram.event Update id=815033278 is handled. Duration 8763 ms by bot id=8597770782
+2026-04-19 19:46:04,036 INFO aiogram.event Update id=815033279 is handled. Duration 7165 ms by bot id=8597770782
+2026-04-19 19:46:25,646 INFO aiogram.event Update id=815033280 is handled. Duration 1218 ms by bot id=8597770782
+2026-04-19 19:46:39,853 INFO aiogram.event Update id=815033281 is handled. Duration 3978 ms by bot id=8597770782
+2026-04-19 19:46:47,833 INFO aiogram.event Update id=815033282 is handled. Duration 4974 ms by bot id=8597770782
+2026-04-19 19:46:56,741 INFO aiogram.event Update id=815033283 is handled. Duration 641 ms by bot id=8597770782
+2026-04-19 19:47:29,908 INFO aiogram.event Update id=815033284 is handled. Duration 654 ms by bot id=8597770782
+2026-04-19 19:47:34,632 INFO aiogram.event Update id=815033285 is handled. Duration 618 ms by bot id=8597770782
+2026-04-19 19:47:38,995 INFO aiogram.event Update id=815033286 is handled. Duration 2627 ms by bot id=8597770782
+2026-04-19 19:47:46,748 INFO aiogram.event Update id=815033287 is handled. Duration 2646 ms by bot id=8597770782
+2026-04-19 19:55:02,890 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-19 19:55:02,891 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 19:55:15,690 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 22:14:28,804 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 22:14:28,805 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 22:14:31,559 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 22:14:33,413 INFO aiogram.event Update id=815033289 is handled. Duration 1850 ms by bot id=8597770782
+2026-04-19 22:15:11,360 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-19 22:15:13,720 INFO aiogram.dispatcher Start polling
+2026-04-19 22:15:14,335 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-19 22:15:55,911 INFO aiogram.event Update id=815033290 is handled. Duration 2404 ms by bot id=8597770782
+2026-04-19 22:16:36,460 INFO aiogram.event Update id=815033291 is handled. Duration 6195 ms by bot id=8597770782
+2026-04-19 22:16:46,215 INFO aiogram.event Update id=815033293 is handled. Duration 2182 ms by bot id=8597770782
+2026-04-19 22:16:47,784 INFO aiogram.event Update id=815033292 is handled. Duration 8005 ms by bot id=8597770782
+2026-04-19 22:16:58,367 INFO aiogram.event Update id=815033294 is handled. Duration 708 ms by bot id=8597770782
+2026-04-19 22:16:58,988 INFO aiogram.event Update id=815033295 is handled. Duration 718 ms by bot id=8597770782
+2026-04-19 22:17:03,390 INFO aiogram.event Update id=815033297 is handled. Duration 623 ms by bot id=8597770782
+2026-04-19 22:17:04,694 INFO aiogram.event Update id=815033296 is handled. Duration 3759 ms by bot id=8597770782
+2026-04-19 22:17:05,253 INFO aiogram.event Update id=815033298 is handled. Duration 638 ms by bot id=8597770782
+2026-04-19 22:17:07,937 INFO aiogram.event Update id=815033300 is handled. Duration 1196 ms by bot id=8597770782
+2026-04-19 22:17:41,347 INFO aiogram.event Update id=815033301 is handled. Duration 32738 ms by bot id=8597770782
+2026-04-19 22:17:49,078 INFO aiogram.event Update id=815033299 is handled. Duration 42919 ms by bot id=8597770782
+2026-04-19 22:17:55,911 INFO aiogram.event Update id=815033302 is handled. Duration 653 ms by bot id=8597770782
+2026-04-19 22:17:57,873 INFO aiogram.event Update id=815033303 is handled. Duration 718 ms by bot id=8597770782
+2026-04-19 22:17:58,526 INFO aiogram.event Update id=815033304 is handled. Duration 654 ms by bot id=8597770782
+2026-04-19 22:18:00,576 INFO aiogram.event Update id=815033306 is handled. Duration 656 ms by bot id=8597770782
+2026-04-19 22:18:09,392 INFO aiogram.event Update id=815033311 is handled. Duration 635 ms by bot id=8597770782
+2026-04-19 22:18:09,997 INFO aiogram.event Update id=815033312 is handled. Duration 618 ms by bot id=8597770782
+2026-04-19 22:18:21,396 INFO aiogram.event Update id=815033309 is handled. Duration 20285 ms by bot id=8597770782
+2026-04-19 22:18:30,966 INFO aiogram.event Update id=815033305 is handled. Duration 31764 ms by bot id=8597770782
+2026-04-19 22:18:45,972 INFO aiogram.event Update id=815033315 is handled. Duration 1275 ms by bot id=8597770782
+2026-04-19 22:18:46,700 INFO aiogram.event Update id=815033308 is handled. Duration 46177 ms by bot id=8597770782
+2026-04-19 22:18:49,710 INFO aiogram.event Update id=815033316 is handled. Duration 1252 ms by bot id=8597770782
+2026-04-19 22:18:57,785 INFO aiogram.event Update id=815033313 is handled. Duration 33685 ms by bot id=8597770782
+2026-04-19 22:19:01,016 INFO aiogram.event Update id=815033314 is handled. Duration 34384 ms by bot id=8597770782
+2026-04-19 22:19:02,297 INFO aiogram.event Update id=815033307 is handled. Duration 61774 ms by bot id=8597770782
+2026-04-19 22:19:05,148 INFO aiogram.event Update id=815033317 is handled. Duration 2352 ms by bot id=8597770782
+2026-04-19 22:19:06,931 INFO aiogram.event Update id=815033318 is handled. Duration 1367 ms by bot id=8597770782
+2026-04-19 22:19:07,570 INFO aiogram.event Update id=815033319 is handled. Duration 1253 ms by bot id=8597770782
+2026-04-19 22:19:07,986 INFO aiogram.event Update id=815033310 is handled. Duration 62891 ms by bot id=8597770782
+2026-04-19 22:19:08,733 INFO aiogram.event Update id=815033320 is handled. Duration 1308 ms by bot id=8597770782
+2026-04-19 22:19:12,523 INFO aiogram.event Update id=815033321 is handled. Duration 1403 ms by bot id=8597770782
+2026-04-19 22:19:15,098 INFO aiogram.event Update id=815033322 is handled. Duration 1243 ms by bot id=8597770782
+2026-04-19 22:19:17,886 INFO aiogram.event Update id=815033323 is handled. Duration 1281 ms by bot id=8597770782
+2026-04-19 22:19:20,415 INFO aiogram.event Update id=815033324 is handled. Duration 1437 ms by bot id=8597770782
+2026-04-19 22:19:38,003 INFO aiogram.event Update id=815033325 is handled. Duration 1311 ms by bot id=8597770782
+2026-04-19 22:19:41,808 INFO aiogram.event Update id=815033326 is handled. Duration 1227 ms by bot id=8597770782
+2026-04-19 22:19:54,639 INFO aiogram.event Update id=815033327 is handled. Duration 1245 ms by bot id=8597770782
+2026-04-19 22:20:04,794 INFO aiogram.event Update id=815033328 is handled. Duration 4217 ms by bot id=8597770782
+2026-04-19 22:20:08,844 INFO aiogram.event Update id=815033329 is handled. Duration 1223 ms by bot id=8597770782
+2026-04-19 22:20:18,193 INFO aiogram.event Update id=815033330 is handled. Duration 1305 ms by bot id=8597770782
+2026-04-19 22:20:21,387 INFO aiogram.event Update id=815033331 is handled. Duration 1278 ms by bot id=8597770782
+2026-04-19 22:20:39,212 INFO aiogram.event Update id=815033332 is handled. Duration 16338 ms by bot id=8597770782
+2026-04-19 22:20:40,323 INFO aiogram.event Update id=815033334 is handled. Duration 629 ms by bot id=8597770782
+2026-04-19 22:20:42,637 INFO aiogram.event Update id=815033333 is handled. Duration 5934 ms by bot id=8597770782
+2026-04-19 22:20:51,942 INFO aiogram.event Update id=815033335 is handled. Duration 648 ms by bot id=8597770782
+2026-04-19 22:20:55,139 INFO aiogram.event Update id=815033336 is handled. Duration 663 ms by bot id=8597770782
+2026-04-19 22:21:04,870 INFO aiogram.event Update id=815033337 is handled. Duration 5336 ms by bot id=8597770782
+2026-04-19 22:22:07,326 INFO aiogram.event Update id=815033338 is handled. Duration 3984 ms by bot id=8597770782
+2026-04-19 22:22:10,412 INFO aiogram.event Update id=815033339 is handled. Duration 1343 ms by bot id=8597770782
+2026-04-19 22:22:11,910 INFO aiogram.event Update id=815033340 is handled. Duration 1280 ms by bot id=8597770782
+2026-04-19 22:22:13,664 INFO aiogram.event Update id=815033341 is handled. Duration 1319 ms by bot id=8597770782
+2026-04-19 22:22:15,790 INFO aiogram.event Update id=815033342 is not handled. Duration 2827 ms by bot id=8597770782
+2026-04-19 22:22:15,791 ERROR aiogram.event Cause exception while process update id=815033342 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:22:15,834 INFO aiogram.event Update id=815033343 is not handled. Duration 2870 ms by bot id=8597770782
+2026-04-19 22:22:15,834 ERROR aiogram.event Cause exception while process update id=815033343 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:22:15,903 INFO aiogram.event Update id=815033344 is handled. Duration 1219 ms by bot id=8597770782
+2026-04-19 22:22:17,682 INFO aiogram.event Update id=815033346 is handled. Duration 1263 ms by bot id=8597770782
+2026-04-19 22:22:18,282 INFO aiogram.event Update id=815033345 is handled. Duration 2965 ms by bot id=8597770782
+2026-04-19 22:22:35,351 INFO aiogram.event Update id=815033347 is handled. Duration 16892 ms by bot id=8597770782
+2026-04-19 22:23:17,422 INFO aiogram.event Update id=815033348 is handled. Duration 19709 ms by bot id=8597770782
+2026-04-19 22:23:27,780 INFO aiogram.event Update id=815033349 is handled. Duration 1260 ms by bot id=8597770782
+2026-04-19 22:23:29,231 INFO aiogram.event Update id=815033354 is handled. Duration 1302 ms by bot id=8597770782
+2026-04-19 22:23:30,079 INFO aiogram.event Update id=815033351 is not handled. Duration 2850 ms by bot id=8597770782
+2026-04-19 22:23:30,079 ERROR aiogram.event Cause exception while process update id=815033351 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:23:30,104 INFO aiogram.event Update id=815033353 is not handled. Duration 2875 ms by bot id=8597770782
+2026-04-19 22:23:30,104 ERROR aiogram.event Cause exception while process update id=815033353 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:23:30,168 INFO aiogram.event Update id=815033350 is not handled. Duration 2939 ms by bot id=8597770782
+2026-04-19 22:23:30,168 ERROR aiogram.event Cause exception while process update id=815033350 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:23:30,341 INFO aiogram.event Update id=815033352 is not handled. Duration 3112 ms by bot id=8597770782
+2026-04-19 22:23:30,341 ERROR aiogram.event Cause exception while process update id=815033352 by bot id=8597770782
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/bot.py", line 2813, in search_flip_page
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/user_activity.py", line 33, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/antiflood.py", line 59, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/bot.py", line 2819, in search_flip_page
+    await callback.message.edit_reply_markup(reply_markup=build_search_results_keyboard(sess))
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "/Users/adm/Desktop/Bot/venv/lib/python3.14/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-04-19 22:23:33,817 INFO aiogram.event Update id=815033355 is handled. Duration 1257 ms by bot id=8597770782
+2026-04-19 22:23:34,986 INFO aiogram.event Update id=815033356 is handled. Duration 1333 ms by bot id=8597770782
+2026-04-19 22:23:36,414 INFO aiogram.event Update id=815033357 is handled. Duration 731 ms by bot id=8597770782
+2026-04-19 22:23:39,991 INFO aiogram.event Update id=815033358 is handled. Duration 1322 ms by bot id=8597770782
+2026-04-19 22:23:46,157 INFO aiogram.event Update id=815033359 is handled. Duration 1365 ms by bot id=8597770782
+2026-04-19 22:24:38,287 INFO aiogram.event Update id=815033360 is handled. Duration 47221 ms by bot id=8597770782
+2026-04-19 22:26:07,447 INFO aiogram.event Update id=815033361 is handled. Duration 2895 ms by bot id=8597770782
+2026-04-19 22:26:12,376 INFO aiogram.event Update id=815033362 is handled. Duration 1278 ms by bot id=8597770782
+2026-04-19 22:26:19,647 INFO aiogram.event Update id=815033363 is handled. Duration 1376 ms by bot id=8597770782
+2026-04-19 22:26:25,539 INFO aiogram.event Update id=815033364 is handled. Duration 1281 ms by bot id=8597770782
+2026-04-19 22:26:27,940 INFO aiogram.event Update id=815033365 is handled. Duration 2582 ms by bot id=8597770782
+2026-04-19 22:26:30,715 INFO aiogram.event Update id=815033366 is handled. Duration 615 ms by bot id=8597770782
+2026-04-19 22:26:40,853 INFO aiogram.event Update id=815033367 is handled. Duration 628 ms by bot id=8597770782
+2026-04-19 22:26:55,489 INFO aiogram.event Update id=815033368 is handled. Duration 6072 ms by bot id=8597770782
+2026-04-19 22:29:09,535 INFO aiogram.event Update id=815033369 is handled. Duration 4154 ms by bot id=8597770782
+2026-04-19 22:29:41,324 INFO aiogram.event Update id=815033370 is handled. Duration 20447 ms by bot id=8597770782
+2026-04-19 22:31:09,155 INFO aiogram.event Update id=815033371 is handled. Duration 4210 ms by bot id=8597770782
+2026-04-19 22:32:06,459 INFO aiogram.event Update id=815033372 is handled. Duration 54138 ms by bot id=8597770782
+2026-04-19 22:33:28,833 INFO aiogram.event Update id=815033373 is handled. Duration 68723 ms by bot id=8597770782
+2026-04-19 23:09:53,556 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 23:09:53,556 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 23:10:06,659 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 23:13:34,390 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-19 23:13:34,390 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 23:13:47,304 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 23:40:41,721 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 23:40:41,722 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 23:40:54,604 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-19 23:57:52,144 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-19 23:57:52,144 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-19 23:58:04,908 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 00:20:13,513 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 00:20:13,514 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 00:20:26,565 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 00:41:53,906 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 00:41:53,907 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 00:42:06,871 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 02:24:21,196 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 02:24:21,196 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 02:24:24,283 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 02:24:31,541 INFO aiogram.event Update id=815033374 is handled. Duration 7267 ms by bot id=8597770782
+2026-04-20 02:25:36,751 INFO aiogram.event Update id=815033375 is handled. Duration 56162 ms by bot id=8597770782
+2026-04-20 03:31:46,509 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 03:31:46,509 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 03:31:59,498 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 03:49:33,496 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 03:49:33,496 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 03:49:46,246 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 05:05:44,164 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 05:05:44,164 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 05:05:57,121 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 06:01:12,806 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 06:01:12,806 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 06:01:25,966 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 06:18:31,507 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 06:18:31,507 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 06:18:44,877 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 07:31:25,404 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 07:31:25,404 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 07:31:38,789 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 08:37:06,264 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 08:37:06,264 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 08:37:19,142 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 09:38:04,472 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 09:38:04,472 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 09:38:17,550 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 10:37:04,714 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 10:37:04,714 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 10:37:17,738 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 10:56:35,289 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 10:56:35,289 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 10:56:48,142 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 11:57:10,841 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 11:57:10,842 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 11:57:24,422 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 12:03:02,709 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-20 12:03:02,710 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 12:03:15,678 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 12:23:40,737 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 12:23:40,737 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 12:23:53,631 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 12:46:44,642 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 12:46:44,643 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 12:46:57,618 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 14:03:12,342 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 14:03:12,342 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 14:03:25,540 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 15:19:29,938 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-20 15:19:29,938 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 15:19:42,872 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-20 19:07:17,503 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-20 19:07:17,504 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-20 19:07:18,508 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:07:18,508 WARNING aiogram.dispatcher Sleep for 1.191856 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-20 19:07:19,701 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:07:19,701 WARNING aiogram.dispatcher Sleep for 1.563466 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-20 19:07:21,267 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:07:21,267 WARNING aiogram.dispatcher Sleep for 2.162671 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-20 19:30:05,619 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:05,619 WARNING aiogram.dispatcher Sleep for 2.713189 seconds and try again... (tryings = 4, bot id = 8597770782)
+2026-04-20 19:30:08,334 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:08,334 WARNING aiogram.dispatcher Sleep for 3.700619 seconds and try again... (tryings = 5, bot id = 8597770782)
+2026-04-20 19:30:12,036 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:12,036 WARNING aiogram.dispatcher Sleep for 4.862466 seconds and try again... (tryings = 6, bot id = 8597770782)
+2026-04-20 19:30:16,901 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:16,901 WARNING aiogram.dispatcher Sleep for 4.964208 seconds and try again... (tryings = 7, bot id = 8597770782)
+2026-04-20 19:30:21,867 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:21,867 WARNING aiogram.dispatcher Sleep for 4.882197 seconds and try again... (tryings = 8, bot id = 8597770782)
+2026-04-20 19:30:26,750 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:26,751 WARNING aiogram.dispatcher Sleep for 5.098419 seconds and try again... (tryings = 9, bot id = 8597770782)
+2026-04-20 19:30:31,851 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:31,851 WARNING aiogram.dispatcher Sleep for 4.880424 seconds and try again... (tryings = 10, bot id = 8597770782)
+2026-04-20 19:30:36,734 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:36,735 WARNING aiogram.dispatcher Sleep for 4.886552 seconds and try again... (tryings = 11, bot id = 8597770782)
+2026-04-20 19:30:41,623 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:41,624 WARNING aiogram.dispatcher Sleep for 4.976006 seconds and try again... (tryings = 12, bot id = 8597770782)
+2026-04-20 19:30:46,603 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:46,603 WARNING aiogram.dispatcher Sleep for 5.086134 seconds and try again... (tryings = 13, bot id = 8597770782)
+2026-04-20 19:30:51,691 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:51,691 WARNING aiogram.dispatcher Sleep for 4.591858 seconds and try again... (tryings = 14, bot id = 8597770782)
+2026-04-20 19:30:56,285 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-20 19:30:56,285 WARNING aiogram.dispatcher Sleep for 4.990075 seconds and try again... (tryings = 15, bot id = 8597770782)
+2026-04-20 19:31:01,563 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [No route to host]
+2026-04-20 19:31:01,563 WARNING aiogram.dispatcher Sleep for 5.260797 seconds and try again... (tryings = 16, bot id = 8597770782)
+2026-04-20 19:31:33,239 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-20 19:32:04,439 ERROR asyncio Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x112411a90>
+2026-04-21 00:12:59,443 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-21 00:13:30,616 ERROR asyncio Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x109719a90>
+2026-04-21 00:17:59,193 INFO root Бот запущен: сборка с распознаванием фрагментов (голос/видео/аудио). После правок кода обязательно перезапусти процесс (Ctrl+C и снова python bot.py). Действия пользователей пишутся в /Users/adm/Desktop/Bot/bot_actions.log
+2026-04-21 00:18:00,207 INFO aiogram.dispatcher Start polling
+2026-04-21 00:18:00,286 INFO aiogram.dispatcher Run polling for bot @Your_music_correct_bot id=8597770782 - 'Music | bot'
+2026-04-21 00:18:08,183 INFO aiogram.event Update id=815033384 is handled. Duration 1806 ms by bot id=8597770782
+2026-04-21 00:18:18,245 INFO aiogram.event Update id=815033385 is handled. Duration 2579 ms by bot id=8597770782
+2026-04-21 00:18:21,539 INFO aiogram.event Update id=815033386 is handled. Duration 364 ms by bot id=8597770782
+2026-04-21 00:18:28,074 INFO aiogram.event Update id=815033387 is handled. Duration 315 ms by bot id=8597770782
+2026-04-21 00:18:35,525 INFO aiogram.event Update id=815033388 is handled. Duration 133 ms by bot id=8597770782
+2026-04-21 00:18:44,438 INFO aiogram.event Update id=815033389 is handled. Duration 131 ms by bot id=8597770782
+2026-04-21 00:18:48,147 INFO aiogram.event Update id=815033390 is handled. Duration 132 ms by bot id=8597770782
+2026-04-21 00:18:57,092 INFO aiogram.event Update id=815033391 is handled. Duration 3678 ms by bot id=8597770782
+2026-04-21 00:19:17,174 INFO aiogram.event Update id=815033392 is handled. Duration 11839 ms by bot id=8597770782
+2026-04-21 00:22:28,745 INFO aiogram.event Update id=815033393 is handled. Duration 109 ms by bot id=8597770782
+2026-04-21 00:22:32,773 INFO aiogram.event Update id=815033394 is handled. Duration 113 ms by bot id=8597770782
+2026-04-21 00:22:47,117 INFO aiogram.event Update id=815033396 is handled. Duration 741 ms by bot id=8597770782
+2026-04-21 00:22:48,538 INFO aiogram.event Update id=815033395 is handled. Duration 2249 ms by bot id=8597770782
+2026-04-21 00:23:11,888 INFO aiogram.event Update id=815033397 is handled. Duration 2211 ms by bot id=8597770782
+2026-04-21 00:23:46,374 INFO aiogram.event Update id=815033398 is handled. Duration 1258 ms by bot id=8597770782
+2026-04-21 00:23:50,879 INFO aiogram.event Update id=815033399 is handled. Duration 1984 ms by bot id=8597770782
+2026-04-21 00:23:54,633 INFO aiogram.event Update id=815033400 is handled. Duration 2508 ms by bot id=8597770782
+2026-04-21 00:24:06,569 INFO aiogram.event Update id=815033401 is handled. Duration 272 ms by bot id=8597770782
+2026-04-21 00:24:18,773 INFO aiogram.event Update id=815033402 is handled. Duration 125 ms by bot id=8597770782
+2026-04-21 00:24:34,454 INFO aiogram.event Update id=815033403 is handled. Duration 101 ms by bot id=8597770782
+2026-04-21 00:24:39,473 INFO aiogram.event Update id=815033404 is handled. Duration 215 ms by bot id=8597770782
+2026-04-21 00:24:49,815 INFO aiogram.event Update id=815033405 is handled. Duration 217 ms by bot id=8597770782
+2026-04-21 00:24:54,478 INFO aiogram.event Update id=815033406 is handled. Duration 204 ms by bot id=8597770782
+2026-04-21 00:24:56,886 INFO aiogram.event Update id=815033407 is handled. Duration 254 ms by bot id=8597770782
+2026-04-21 00:25:04,301 INFO aiogram.event Update id=815033408 is handled. Duration 204 ms by bot id=8597770782
+2026-04-21 00:25:06,442 INFO aiogram.event Update id=815033409 is handled. Duration 202 ms by bot id=8597770782
+2026-04-21 00:52:37,350 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 00:52:37,350 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 00:52:49,374 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 01:28:13,457 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 01:28:13,458 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 01:28:25,640 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 02:58:02,394 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 02:58:02,394 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 02:58:15,814 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 05:57:52,594 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 05:57:52,605 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 05:58:04,345 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 08:01:48,361 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 08:01:48,364 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 10:03:32,857 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 10:03:32,864 WARNING aiogram.dispatcher Sleep for 1.396421 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-21 10:03:34,297 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-21 10:03:34,297 WARNING aiogram.dispatcher Sleep for 1.865322 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-21 10:03:36,181 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-21 10:03:36,181 WARNING aiogram.dispatcher Sleep for 2.280792 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-21 10:03:49,151 INFO aiogram.dispatcher Connection established (tryings = 4, bot id = 8597770782)
+2026-04-21 11:04:45,039 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 11:04:45,043 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 11:04:56,578 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 13:06:53,311 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 13:06:53,317 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 13:07:05,038 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 14:08:03,231 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 14:08:03,238 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 14:08:14,714 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 16:10:29,267 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 16:10:29,269 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 17:54:46,893 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 17:54:46,896 WARNING aiogram.dispatcher Sleep for 1.443371 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-21 18:13:08,618 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-04-21 18:13:08,620 WARNING aiogram.dispatcher Sleep for 1.869254 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-21 18:13:21,195 INFO aiogram.dispatcher Connection established (tryings = 3, bot id = 8597770782)
+2026-04-21 20:05:24,000 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 20:05:24,001 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 20:05:35,929 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 20:31:33,481 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 20:31:33,481 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 20:31:45,160 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 21:00:54,322 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 21:00:54,322 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 21:01:06,007 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-21 22:15:13,847 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-21 22:15:13,855 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 22:15:14,874 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-21 22:15:14,920 WARNING aiogram.dispatcher Sleep for 1.315908 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-21 22:15:16,240 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-21 22:15:16,241 WARNING aiogram.dispatcher Sleep for 1.677212 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-21 22:15:17,922 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-21 22:15:17,923 WARNING aiogram.dispatcher Sleep for 2.098826 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-21 22:15:30,614 INFO aiogram.dispatcher Connection established (tryings = 4, bot id = 8597770782)
+2026-04-21 23:16:26,207 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-21 23:16:26,210 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-21 23:16:38,036 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 00:57:12,394 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 60] Operation timed out
+2026-04-22 00:57:12,397 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 00:57:23,839 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 02:57:59,304 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 02:57:59,316 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 02:58:00,335 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 02:58:00,336 WARNING aiogram.dispatcher Sleep for 1.348786 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-22 02:58:01,694 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 02:58:01,695 WARNING aiogram.dispatcher Sleep for 1.761010 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-22 02:58:03,460 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 02:58:03,461 WARNING aiogram.dispatcher Sleep for 2.165115 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-22 02:58:16,330 INFO aiogram.dispatcher Connection established (tryings = 4, bot id = 8597770782)
+2026-04-22 04:58:25,589 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 04:58:25,594 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 04:58:37,084 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 06:14:41,463 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 06:14:41,466 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 06:14:53,135 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 08:02:19,165 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 08:02:19,169 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 08:02:30,775 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 09:03:32,902 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 09:03:32,906 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 09:03:44,598 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 11:05:27,151 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 11:05:27,166 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 11:05:28,187 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 11:05:28,187 WARNING aiogram.dispatcher Sleep for 1.264223 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-22 11:05:29,458 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 11:05:29,458 WARNING aiogram.dispatcher Sleep for 1.583421 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-22 11:05:31,043 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-04-22 11:05:31,043 WARNING aiogram.dispatcher Sleep for 2.033812 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-22 11:05:43,836 INFO aiogram.dispatcher Connection established (tryings = 4, bot id = 8597770782)
+2026-04-22 12:06:41,446 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 12:06:41,449 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 12:06:53,107 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 14:08:50,687 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 60] Operation timed out
+2026-04-22 14:08:50,690 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 14:09:02,423 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 15:22:21,268 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 15:22:21,271 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 15:22:23,104 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 15:22:25,608 INFO aiogram.event Update id=815033410 is handled. Duration 2494 ms by bot id=8597770782
+2026-04-22 15:52:38,776 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 15:52:38,777 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 15:52:50,593 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 16:31:17,093 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 16:31:17,094 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 16:31:28,983 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 16:51:21,374 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 16:51:21,374 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 16:51:33,463 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 17:21:50,663 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 17:21:50,663 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 17:22:02,513 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 17:44:52,297 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 17:44:52,297 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 17:45:04,303 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 18:04:46,836 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 18:04:46,836 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 18:04:58,679 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 19:41:13,842 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 19:41:13,843 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 19:41:25,880 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 20:44:03,575 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 20:44:03,575 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 20:44:15,444 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 22:05:06,436 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-22 22:05:06,437 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 22:05:18,732 INFO aiogram.dispatcher Connection established (tryings = 1, bot id = 8597770782)
+2026-04-22 22:15:17,820 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:15:17,820 WARNING aiogram.dispatcher Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8597770782)
+2026-04-22 22:16:29,820 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:16:29,821 WARNING aiogram.dispatcher Sleep for 1.188742 seconds and try again... (tryings = 1, bot id = 8597770782)
+2026-04-22 22:17:41,821 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:17:41,821 WARNING aiogram.dispatcher Sleep for 1.743146 seconds and try again... (tryings = 2, bot id = 8597770782)
+2026-04-22 22:18:53,821 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:18:53,822 WARNING aiogram.dispatcher Sleep for 2.241788 seconds and try again... (tryings = 3, bot id = 8597770782)
+2026-04-22 22:20:06,822 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:20:06,822 WARNING aiogram.dispatcher Sleep for 2.993225 seconds and try again... (tryings = 4, bot id = 8597770782)
+2026-04-22 22:21:19,822 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:21:19,822 WARNING aiogram.dispatcher Sleep for 4.109440 seconds and try again... (tryings = 5, bot id = 8597770782)
+2026-04-22 22:22:34,822 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:22:34,823 WARNING aiogram.dispatcher Sleep for 5.054091 seconds and try again... (tryings = 6, bot id = 8597770782)
+2026-04-22 22:23:50,822 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:23:50,822 WARNING aiogram.dispatcher Sleep for 5.024195 seconds and try again... (tryings = 7, bot id = 8597770782)
+2026-04-22 22:25:06,822 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:25:06,822 WARNING aiogram.dispatcher Sleep for 4.931993 seconds and try again... (tryings = 8, bot id = 8597770782)
+2026-04-22 22:26:21,823 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:26:21,824 WARNING aiogram.dispatcher Sleep for 4.985358 seconds and try again... (tryings = 9, bot id = 8597770782)
+2026-04-22 22:27:36,824 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:27:36,825 WARNING aiogram.dispatcher Sleep for 4.940025 seconds and try again... (tryings = 10, bot id = 8597770782)
+2026-04-22 22:28:51,824 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:28:51,824 WARNING aiogram.dispatcher Sleep for 5.053057 seconds and try again... (tryings = 11, bot id = 8597770782)
+2026-04-22 22:30:07,824 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:30:07,825 WARNING aiogram.dispatcher Sleep for 4.898634 seconds and try again... (tryings = 12, bot id = 8597770782)
+2026-04-22 22:31:22,825 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:31:22,826 WARNING aiogram.dispatcher Sleep for 5.087693 seconds and try again... (tryings = 13, bot id = 8597770782)
+2026-04-22 22:32:38,825 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:32:38,825 WARNING aiogram.dispatcher Sleep for 4.981704 seconds and try again... (tryings = 14, bot id = 8597770782)
+2026-04-22 22:33:53,825 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:33:53,826 WARNING aiogram.dispatcher Sleep for 4.913225 seconds and try again... (tryings = 15, bot id = 8597770782)
+2026-04-22 22:35:08,826 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:35:08,827 WARNING aiogram.dispatcher Sleep for 4.925243 seconds and try again... (tryings = 16, bot id = 8597770782)
+2026-04-22 22:36:23,825 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:36:23,826 WARNING aiogram.dispatcher Sleep for 5.004994 seconds and try again... (tryings = 17, bot id = 8597770782)
+2026-04-22 22:37:39,826 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:37:39,826 WARNING aiogram.dispatcher Sleep for 4.984813 seconds and try again... (tryings = 18, bot id = 8597770782)
+2026-04-22 22:38:54,826 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:38:54,826 WARNING aiogram.dispatcher Sleep for 5.015479 seconds and try again... (tryings = 19, bot id = 8597770782)
+2026-04-22 22:40:10,827 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:40:10,827 WARNING aiogram.dispatcher Sleep for 4.994901 seconds and try again... (tryings = 20, bot id = 8597770782)
+2026-04-22 22:41:25,827 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:41:25,828 WARNING aiogram.dispatcher Sleep for 4.907355 seconds and try again... (tryings = 21, bot id = 8597770782)
+2026-04-22 22:42:40,828 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:42:40,828 WARNING aiogram.dispatcher Sleep for 4.997571 seconds and try again... (tryings = 22, bot id = 8597770782)
+2026-04-22 22:43:56,828 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:43:56,828 WARNING aiogram.dispatcher Sleep for 4.853264 seconds and try again... (tryings = 23, bot id = 8597770782)
+2026-04-22 22:45:11,828 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:45:11,829 WARNING aiogram.dispatcher Sleep for 5.015378 seconds and try again... (tryings = 24, bot id = 8597770782)
+2026-04-22 22:46:27,829 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:46:27,829 WARNING aiogram.dispatcher Sleep for 4.999958 seconds and try again... (tryings = 25, bot id = 8597770782)
+2026-04-22 22:47:43,828 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:47:43,828 WARNING aiogram.dispatcher Sleep for 5.048290 seconds and try again... (tryings = 26, bot id = 8597770782)
+2026-04-22 22:48:59,829 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:48:59,830 WARNING aiogram.dispatcher Sleep for 4.944452 seconds and try again... (tryings = 27, bot id = 8597770782)
+2026-04-22 22:50:14,829 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:50:14,830 WARNING aiogram.dispatcher Sleep for 5.138166 seconds and try again... (tryings = 28, bot id = 8597770782)
+2026-04-22 22:51:30,830 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:51:30,830 WARNING aiogram.dispatcher Sleep for 4.959532 seconds and try again... (tryings = 29, bot id = 8597770782)
+2026-04-22 22:52:45,829 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:52:45,830 WARNING aiogram.dispatcher Sleep for 5.085641 seconds and try again... (tryings = 30, bot id = 8597770782)
+2026-04-22 22:54:01,830 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:54:01,831 WARNING aiogram.dispatcher Sleep for 5.027192 seconds and try again... (tryings = 31, bot id = 8597770782)
+2026-04-22 22:55:17,830 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:55:17,830 WARNING aiogram.dispatcher Sleep for 4.951427 seconds and try again... (tryings = 32, bot id = 8597770782)
+2026-04-22 22:56:32,831 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:56:32,831 WARNING aiogram.dispatcher Sleep for 4.828433 seconds and try again... (tryings = 33, bot id = 8597770782)
+2026-04-22 22:57:47,831 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:57:47,832 WARNING aiogram.dispatcher Sleep for 4.973052 seconds and try again... (tryings = 34, bot id = 8597770782)
+2026-04-22 22:59:02,831 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 22:59:02,831 WARNING aiogram.dispatcher Sleep for 5.193826 seconds and try again... (tryings = 35, bot id = 8597770782)
+2026-04-22 23:00:18,832 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 23:00:18,834 WARNING aiogram.dispatcher Sleep for 4.867540 seconds and try again... (tryings = 36, bot id = 8597770782)
+2026-04-22 23:01:33,833 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 23:01:33,833 WARNING aiogram.dispatcher Sleep for 5.031545 seconds and try again... (tryings = 37, bot id = 8597770782)
+2026-04-22 23:02:49,833 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 23:02:49,833 WARNING aiogram.dispatcher Sleep for 4.924947 seconds and try again... (tryings = 38, bot id = 8597770782)
+2026-04-22 23:04:04,833 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 23:04:04,834 WARNING aiogram.dispatcher Sleep for 5.075742 seconds and try again... (tryings = 39, bot id = 8597770782)
+2026-04-22 23:05:20,833 ERROR aiogram.dispatcher Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-04-22 23:05:20,834 WARNING aiogram.dispatcher Sleep for 5.043313 seconds and try again... (tryings = 40, bot id = 8597770782)
+2026-04-22 23:05:36,659 INFO aiogram.dispatcher Connection established (tryings = 41, bot id = 8597770782)

@@ -1,0 +1,19 @@
+# Прямые зависимости проекта
+aiogram==3.26.0
+python-dotenv==1.0.1
+aiosqlite==0.22.1
+beautifulsoup4==4.12.3
+requests==2.32.3
+yt-dlp==2026.3.17
+
+# Транзитивные (зафиксированы для стабильного деплоя на VPS)
+aiohappyeyeballs==2.6.1
+aiohttp==3.13.5
+aiosignal==1.4.0
+attrs==26.1.0
+certifi==2026.2.25
+frozenlist==1.8.0
+magic-filter==1.0.12
+multidict==6.7.1
+propcache==0.4.1
+yarl==1.23.0

@@ -1,0 +1,196 @@
+2026-04-18 23:34:45,619 INFO user=1050132490 action=search Витаминка
+2026-04-18 23:35:00,160 INFO user=1050132490 action=send_track cached Витаминка — Тима Белорусских
+2026-04-18 23:35:35,236 INFO user=1050132490 action=preview Витаминка — Тима Белорусских
+2026-04-18 23:35:52,994 INFO user=1050132490 action=search Лиза
+2026-04-18 23:36:39,799 INFO user=1050132490 action=send_track download Лиза — FACE
+2026-04-18 23:37:19,567 INFO user=1050132490 action=open_history 2 items
+2026-04-18 23:37:29,317 INFO user=1050132490 action=send_track cached Лиза — FACE
+2026-04-18 23:43:19,365 INFO user=1050132490 action=search Солнышко
+2026-04-18 23:44:18,864 INFO user=1050132490 action=send_track download Солнышко в руках - Солнышко в руках — Werd
+2026-04-18 23:45:04,923 INFO user=1050132490 action=send_track download Демо - Солнышко — Vadim Pronin
+2026-04-18 23:49:59,336 INFO user=1050132490 action=search Никотин
+2026-04-18 23:50:56,897 INFO user=1050132490 action=send_track download Пэссо – Никотин — $anchiz🥀🖤
+2026-04-18 23:51:22,181 INFO user=1050132490 action=search Лиза
+2026-04-18 23:51:33,477 INFO user=1050132490 action=send_track cached Лиза — FACE
+2026-04-18 23:51:37,552 INFO user=1050132490 action=search Пессо
+2026-04-18 23:52:01,462 INFO user=1050132490 action=send_track download пессо — quatro
+2026-04-18 23:52:44,813 INFO user=1050132490 action=send_track_share cached пессо — quatro
+2026-04-18 23:56:55,481 INFO user=1050132490 action=search Дождь
+2026-04-18 23:57:48,547 INFO user=1050132490 action=send_track download Дождь — SODA LUV
+2026-04-18 23:57:56,429 INFO user=1050132490 action=send_track cached Дождь — SODA LUV
+2026-04-18 23:58:01,143 INFO user=1050132490 action=send_track_share cached Дождь — SODA LUV
+2026-04-19 00:15:08,403 INFO user=718096936 action=yandex_import_fail Не удалось разобрать страницу плейлиста.
+2026-04-19 00:15:25,552 INFO user=718096936 action=yandex_import_fail Не удалось разобрать страницу плейлиста.
+2026-04-19 00:15:39,580 INFO user=718096936 action=yandex_import_fail Не удалось разобрать страницу плейлиста.
+2026-04-19 00:16:00,697 INFO user=718096936 action=search https://music.yandex.ru/album/38323613/track/143183037?ref_id=15D51AD0-6FE4-478C-852B-5737FCF7F538&utm_medium=copy_link
+2026-04-19 01:20:40,446 INFO user=1050132490 action=admin_panel_open cmd
+2026-04-19 01:20:45,170 INFO user=1050132490 action=admin_nav users
+2026-04-19 01:20:49,840 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:20:53,323 INFO user=1050132490 action=admin_nav stats
+2026-04-19 01:21:11,365 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:21:14,105 INFO user=1050132490 action=admin_nav broadcast_start
+2026-04-19 01:21:19,860 INFO user=1050132490 action=admin_broadcast_cancel 
+2026-04-19 01:21:22,334 INFO user=1050132490 action=admin_nav logs
+2026-04-19 01:21:36,644 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:21:40,323 INFO user=1050132490 action=admin_nav ops
+2026-04-19 01:21:45,936 INFO user=1050132490 action=ops_clear_cache 27
+2026-04-19 01:21:49,845 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:21:52,508 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 01:22:00,497 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:22:02,770 INFO user=1050132490 action=admin_nav settings
+2026-04-19 01:22:06,931 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:22:13,797 INFO user=1050132490 action=search Витаминка
+2026-04-19 01:23:13,431 INFO user=1050132490 action=send_track download Витаминка — Тима Белорусских
+2026-04-19 01:24:11,202 INFO user=1050132490 action=search /abmins
+2026-04-19 01:24:19,603 INFO user=1050132490 action=admin_panel_open cmd
+2026-04-19 01:24:23,052 INFO user=1050132490 action=admin_nav stats
+2026-04-19 01:24:27,658 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:24:29,400 INFO user=1050132490 action=admin_nav users
+2026-04-19 01:24:31,997 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:24:33,795 INFO user=1050132490 action=admin_nav broadcast_start
+2026-04-19 01:24:37,193 INFO user=1050132490 action=admin_broadcast_cancel 
+2026-04-19 01:24:47,782 INFO user=1050132490 action=admin_nav ops
+2026-04-19 01:24:52,017 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:24:54,797 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 01:25:05,245 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:36:35,914 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-19 01:36:39,957 INFO user=1050132490 action=admin_nav home
+2026-04-19 01:36:45,541 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 01:36:51,880 INFO user=1050132490 action=mono_toggle_limits True
+2026-04-19 01:36:54,750 INFO user=1050132490 action=mono_toggle_limits False
+2026-04-19 01:37:01,616 INFO user=1050132490 action=mono_set_limit 2
+2026-04-19 01:37:07,650 INFO user=1050132490 action=mono_toggle_limits True
+2026-04-19 15:43:46,101 INFO user=1050132490 action=rec_menu_open 
+2026-04-19 15:43:56,177 INFO user=1050132490 action=rec_mix_day 
+2026-04-19 15:44:39,510 INFO user=1050132490 action=send_track download T-Fest - Прониклась мной — new music every friday
+2026-04-19 16:05:22,364 INFO user=1050132490 action=search Витаминка
+2026-04-19 16:05:34,666 INFO user=1050132490 action=send_track cached Витаминка — Тима Белорусских
+2026-04-19 16:05:43,749 INFO user=1050132490 action=share_track file_id Витаминка
+2026-04-19 16:34:21,576 INFO user=1050132490 action=search Витаминка
+2026-04-19 16:34:41,999 INFO user=1050132490 action=search Витаминка Тима белорусских
+2026-04-19 16:35:45,857 INFO user=1050132490 action=send_track download витаминка тима белорусских tik tok remix — C0c41n
+2026-04-19 16:46:53,318 INFO user=1050132490 action=search Витаминка
+2026-04-19 16:47:46,558 INFO user=1050132490 action=send_track download 2. Тима Белорусских - Витаминка — LithuaniaSounds
+2026-04-19 16:48:16,777 INFO user=1050132490 action=search Тима белорусских Витаминка
+2026-04-19 16:48:42,721 INFO user=1050132490 action=send_track download Тима Белорусских - Витаминка — Anastasia Gondar
+2026-04-19 16:48:59,579 INFO user=1050132490 action=search Порно звезда
+2026-04-19 16:50:03,992 INFO user=1050132490 action=send_track download badCurt - Порно звезда — 𝑎𝑤𝑞𝑎𝑤𝑤𝑎𝑤𝑞𝑎𝑎𝑤𝑞𝑎𝑎𝑞𝑤𝑎𝑞𝑤𝑎𝑞𝑎𝑎𝑎𝑤𝑎𝑤𝑞𝑎𝑤𝑠
+2026-04-19 16:54:45,793 INFO user=1050132490 action=search Порно Звезда
+2026-04-19 16:56:07,402 INFO user=1050132490 action=send_track download Pharaoh & ЛСП - Порно Звезда — grimmjow.w (slowed)
+2026-04-19 16:56:43,552 INFO user=1050132490 action=search Витаминка
+2026-04-19 17:02:41,579 INFO user=1050132490 action=search Витаминка
+2026-04-19 17:02:54,168 INFO user=1050132490 action=send_track cached Витаминка — Тима Белорусских
+2026-04-19 17:03:03,405 INFO user=1050132490 action=search Порно Звезда
+2026-04-19 17:03:16,061 INFO user=1050132490 action=send_track cached Pharaoh & ЛСП - Порно Звезда — grimmjow.w (slowed)
+2026-04-19 17:03:28,745 INFO user=1050132490 action=search Порно Звезда лсп
+2026-04-19 17:04:45,969 INFO user=1050132490 action=send_track download Порнозвезда (feat. ЛСП) — PHARAOH
+2026-04-19 17:09:30,112 INFO user=1050132490 action=open_history 10 items
+2026-04-19 17:09:35,144 INFO user=1050132490 action=rec_menu_open 
+2026-04-19 17:09:39,406 INFO user=1050132490 action=rec_for_you 
+2026-04-19 17:37:50,352 INFO user=1050132490 action=search Незабудка
+2026-04-19 17:38:42,041 INFO user=1050132490 action=send_track download Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-19 17:38:48,106 INFO user=1050132490 action=share_track file_id Тима Белорусских - Незабудка
+2026-04-19 17:39:27,738 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-19 17:39:30,095 INFO user=1050132490 action=admin_nav home
+2026-04-19 17:39:34,977 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 17:39:55,479 INFO user=1050132490 action=mono_set_limit 5
+2026-04-19 17:40:52,564 INFO user=1050132490 action=search Порно Звезда
+2026-04-19 17:41:08,607 INFO user=1050132490 action=send_track cached Pharaoh & ЛСП - Порно Звезда — grimmjow.w (slowed)
+2026-04-19 17:41:25,122 INFO user=1050132490 action=search Солнышко демо
+2026-04-19 17:41:55,199 INFO user=1050132490 action=send_track download Демо - Солнышко — Vadim Pronin
+2026-04-19 17:42:51,714 INFO user=1050132490 action=share_track file_id Демо - Солнышко
+2026-04-19 17:43:10,657 INFO user=718096936 action=search Порно Звезда
+2026-04-19 17:43:20,704 INFO user=718096936 action=send_track cached Pharaoh & ЛСП - Порно Звезда — grimmjow.w (slowed)
+2026-04-19 17:43:32,052 INFO user=718096936 action=search Солнышко
+2026-04-19 17:43:43,583 INFO user=718096936 action=send_track cached Демо - Солнышко — Vadim Pronin
+2026-04-19 17:44:00,425 INFO user=718096936 action=search Витаминки
+2026-04-19 17:44:12,420 INFO user=718096936 action=search Витаминка
+2026-04-19 17:44:27,471 INFO user=718096936 action=send_track cached Витаминка — Тима Белорусских
+2026-04-19 17:44:34,480 INFO user=718096936 action=share_track file_id Витаминка
+2026-04-19 17:44:47,936 INFO user=718096936 action=search Мокрые кроссы
+2026-04-19 17:45:41,555 INFO user=718096936 action=send_track download МОКРЫЕ КРОССЫ — Тима Белорусских
+2026-04-19 17:46:06,215 INFO user=718096936 action=send_track download Мокрые кроссы (speed up) — aqwixx
+2026-04-19 17:46:28,186 INFO user=718096936 action=share_track file_id Мокрые кроссы (speed up)
+2026-04-19 17:47:05,032 INFO user=718096936 action=send_track cached Мокрые кроссы (speed up) — aqwixx
+2026-04-19 17:49:25,798 INFO user=1050132490 action=admin_panel_open cmd
+2026-04-19 17:49:33,376 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 17:49:45,145 INFO user=1050132490 action=admin_nav home
+2026-04-19 17:49:47,645 INFO user=1050132490 action=admin_nav users
+2026-04-19 17:49:55,794 INFO user=1050132490 action=admin_nav home
+2026-04-19 17:49:58,346 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 17:50:16,712 INFO user=1050132490 action=mono_grant_premium 718096936
+2026-04-19 17:53:33,147 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-19 17:53:36,157 INFO user=1050132490 action=admin_nav home
+2026-04-19 17:53:41,770 INFO user=1050132490 action=search Купер
+2026-04-19 17:54:18,767 INFO user=1050132490 action=send_track download SQWOZ BAB — КУПЕР — Новая Школа
+2026-04-19 19:41:59,954 INFO user=1050132490 action=link_audio_recognize tiktok https://vm.tiktok.com/ZGdH8CBJA/
+2026-04-19 19:43:18,150 INFO user=1050132490 action=search Незабудка
+2026-04-19 19:43:34,468 INFO user=1050132490 action=send_track cached Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-19 19:45:12,280 INFO user=1050132490 action=preview Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-19 19:45:16,186 INFO user=1050132490 action=add_playlist Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-19 19:47:29,264 INFO user=1050132490 action=open_history 10 items
+2026-04-19 19:47:34,022 INFO user=1050132490 action=rec_menu_open 
+2026-04-19 19:47:37,023 INFO user=1050132490 action=rec_for_you 
+2026-04-19 19:47:44,738 INFO user=1050132490 action=rec_mix_day 
+2026-04-19 22:14:31,572 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-19 22:14:33,470 INFO user=1050132490 action=search Порно Звезда
+2026-04-19 22:16:30,895 INFO user=1050132490 action=search Незабудка
+2026-04-19 22:16:47,784 INFO user=1050132490 action=send_track cached Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-19 22:17:01,544 INFO user=1281086173 action=search Мамбл
+2026-04-19 22:17:41,346 INFO user=1281086173 action=send_track download МАМБЛ — GONE.Fludd
+2026-04-19 22:17:49,077 INFO user=1099302272 action=send_track download Popular - The Weeknd, Playboi Carti, Madonna (slowed) — vampirefreakk_
+2026-04-19 22:18:08,762 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-19 22:18:21,395 INFO user=1099302272 action=send_track download Popular Monster — Falling In Reverse
+2026-04-19 22:18:24,912 INFO user=754657062 action=search Песня майкрафт
+2026-04-19 22:18:27,698 INFO user=1099302272 action=search Мерин моргенштерн
+2026-04-19 22:18:30,965 INFO user=1099302272 action=send_track download Popular Loner — Rod Wave
+2026-04-19 22:18:44,723 INFO user=1050132490 action=admin_nav home
+2026-04-19 22:18:46,699 INFO user=1099302272 action=send_track download chief keef - save me x legendary lovers mix instrumental (prod. pAblo*) — pAblo*
+2026-04-19 22:18:48,463 INFO user=1050132490 action=admin_nav users
+2026-04-19 22:19:02,296 INFO user=1099302272 action=send_track download Love You Like a Love Song - Selena Gomez & The Scene — cookiecookiez
+2026-04-19 22:19:07,985 INFO user=718096936 action=send_track download Rich me — new music every friday
+2026-04-19 22:19:13,860 INFO user=1050132490 action=admin_nav home
+2026-04-19 22:19:16,610 INFO user=1050132490 action=admin_nav monetization
+2026-04-19 22:19:36,701 INFO user=1050132490 action=mono_grant_premium 1099302272
+2026-04-19 22:19:53,404 INFO user=1050132490 action=mono_grant_premium 1281086173
+2026-04-19 22:20:01,266 INFO user=1099302272 action=search Мерин
+2026-04-19 22:20:17,530 INFO user=1099302272 action=search Мерин моргенштерн
+2026-04-19 22:20:39,212 INFO user=1099302272 action=send_track download Моргенштерн x Барбоскины - Новый Мерин — velvet
+2026-04-19 22:20:39,702 INFO user=754657062 action=rec_menu_open 
+2026-04-19 22:21:04,870 INFO user=718096936 action=send_track cached chief keef - save me x legendary lovers mix instrumental (prod. pAblo*) — pAblo*
+2026-04-19 22:22:03,955 INFO user=1099302272 action=search Face- Ian Connor
+2026-04-19 22:22:35,350 INFO user=1099302272 action=send_track download Face x Lil B - Ian Connor — Margaret🦢
+2026-04-19 22:23:17,421 INFO user=1099302272 action=send_track download Face x Lil b - Ian Connor — Aleksey Stanul
+2026-04-19 22:24:38,286 INFO user=1099302272 action=send_track download FACE - Бляяя Фэйс Вот Ты Флексишь (slowed + reverb) — ianconnor
+2026-04-19 22:26:04,557 INFO user=1050132490 action=admin_nav home
+2026-04-19 22:26:11,103 INFO user=1050132490 action=admin_nav users
+2026-04-19 22:26:18,275 INFO user=1050132490 action=admin_nav home
+2026-04-19 22:26:24,263 INFO user=1050132490 action=admin_nav broadcast_start
+2026-04-19 22:26:25,363 INFO user=1050132490 action=admin_nav broadcast_start
+2026-04-19 22:26:55,489 INFO user=1050132490 action=admin_broadcast_done total=4 ok=4 err=0
+2026-04-19 22:29:06,016 INFO user=1099302272 action=search Кайфоград
+2026-04-19 22:29:41,323 INFO user=1099302272 action=send_track download Кайфоград — Слава КПСС
+2026-04-19 22:31:05,573 INFO user=1050132490 action=search Секс наркотики
+2026-04-19 22:32:06,458 INFO user=1050132490 action=send_track download всё что мы любим секс наркотики (speed up) — секс терминатор
+2026-04-19 22:33:28,832 INFO user=1050132490 action=send_track download Jah Khalib - Все что мы любим секс наркотики — Ksenia Tumanova
+2026-04-20 02:24:26,204 INFO user=1050132490 action=search Минута вечера
+2026-04-20 02:25:36,749 INFO user=1050132490 action=send_track download просто Лера x Тима Белорусских - Минута вечера — Qsiro
+2026-04-21 00:18:06,815 INFO user=1050132490 action=search Незабудка
+2026-04-21 00:18:18,245 INFO user=1050132490 action=send_track cached Тима Белорусских - Незабудка — Тима Белорусских
+2026-04-21 00:18:21,539 INFO user=1050132490 action=share_track file_id Тима Белорусских - Незабудка
+2026-04-21 00:18:28,073 INFO user=1050132490 action=share_track file_id Тима Белорусских - Незабудка
+2026-04-21 00:18:44,314 INFO user=1050132490 action=open_history 10 items
+2026-04-21 00:18:48,022 INFO user=1050132490 action=rec_menu_open 
+2026-04-21 00:18:53,511 INFO user=1050132490 action=rec_mix_day 
+2026-04-21 00:19:17,173 INFO user=1050132490 action=send_track download Scally Milano,163onmyneck - Кид Кади х Popular ( yng4ngel remix) — Yng4ngel
+2026-04-21 00:22:28,649 INFO user=1050132490 action=add_playlist Scally Milano,163onmyneck - Кид Кади х Popular ( yng4ngel remix) — Yng4ngel
+2026-04-21 00:23:45,223 INFO user=1050132490 action=search Минута вечера
+2026-04-21 00:23:50,879 INFO user=1050132490 action=send_track cached просто Лера x Тима Белорусских - Минута вечера — Qsiro
+2026-04-21 00:24:34,357 INFO user=1050132490 action=admin_settings_open reply_kb
+2026-04-21 00:24:39,263 INFO user=1050132490 action=admin_nav home
+2026-04-21 00:24:49,603 INFO user=1050132490 action=admin_nav ops
+2026-04-21 00:24:54,278 INFO user=1050132490 action=admin_nav home
+2026-04-21 00:24:56,636 INFO user=1050132490 action=admin_nav broadcast_start
+2026-04-21 00:25:04,102 INFO user=1050132490 action=admin_nav users
+2026-04-21 00:25:06,245 INFO user=1050132490 action=admin_nav home
+2026-04-22 15:22:23,735 INFO user=1099302272 action=search Хуйня
